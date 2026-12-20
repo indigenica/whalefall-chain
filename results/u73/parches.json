@@ -1,0 +1,1711 @@
+{
+  "tau_s": 5.5,
+  "tau_e": 6.5,
+  "sel_semilla": 20261208,
+  "n_fino": {
+    "1.0": 48,
+    "0.5": 96
+  },
+  "parches": [
+    {
+      "id": "T_00_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        16.0,
+        0.0,
+        40.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_00_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        16.0,
+        0.0,
+        40.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_01_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        16.0,
+        56.0,
+        32.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_01_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        16.0,
+        56.0,
+        32.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_02_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        40.0,
+        24.0,
+        16.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_02_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        40.0,
+        24.0,
+        16.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_03_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_03_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_04_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        48.0,
+        0.0,
+        0.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_04_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        48.0,
+        0.0,
+        0.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_05_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        56.0,
+        16.0,
+        8.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_05_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        56.0,
+        16.0,
+        8.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_06_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        16.0,
+        16.0,
+        24.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_06_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        16.0,
+        16.0,
+        24.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_07_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        8.0,
+        8.0,
+        40.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_07_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        8.0,
+        8.0,
+        40.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_08_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        48.0,
+        56.0,
+        48.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_08_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        48.0,
+        56.0,
+        48.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_09_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        48.0,
+        56.0,
+        8.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_09_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        48.0,
+        56.0,
+        8.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_10_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        48.0,
+        40.0,
+        32.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_10_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        48.0,
+        40.0,
+        32.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_11_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        40.0,
+        32.0,
+        16.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_11_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        40.0,
+        32.0,
+        16.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_12_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        16.0,
+        32.0,
+        0.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_12_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        16.0,
+        32.0,
+        0.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_13_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        0.0,
+        56.0,
+        48.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_13_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        0.0,
+        56.0,
+        48.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_14_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        24.0,
+        56.0,
+        32.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_14_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        24.0,
+        56.0,
+        32.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_15_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        8.0,
+        0.0,
+        32.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_15_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        8.0,
+        0.0,
+        32.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_16_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        8.0,
+        16.0,
+        16.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_16_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        8.0,
+        16.0,
+        16.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_17_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        24.0,
+        0.0,
+        16.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_17_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        24.0,
+        0.0,
+        16.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_18_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        40.0,
+        0.0,
+        40.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_18_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        40.0,
+        0.0,
+        40.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_19_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        48.0,
+        8.0,
+        56.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_19_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        48.0,
+        8.0,
+        56.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_20_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        16.0,
+        56.0,
+        40.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_20_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        16.0,
+        56.0,
+        40.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_21_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        56.0,
+        40.0,
+        48.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_21_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        56.0,
+        40.0,
+        48.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_22_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        0.0,
+        8.0,
+        8.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_22_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        0.0,
+        8.0,
+        8.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_23_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        40.0,
+        48.0,
+        24.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_23_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        40.0,
+        48.0,
+        24.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_24_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        32.0,
+        32.0,
+        56.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_24_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        32.0,
+        32.0,
+        56.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_25_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        24.0,
+        0.0,
+        32.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_25_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        24.0,
+        0.0,
+        32.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_26_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        0.0,
+        32.0,
+        40.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_26_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        0.0,
+        32.0,
+        40.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_27_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        16.0,
+        48.0,
+        24.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_27_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        16.0,
+        48.0,
+        24.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_28_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        32.0,
+        24.0,
+        40.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_28_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        32.0,
+        24.0,
+        40.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_29_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        24.0,
+        24.0,
+        24.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_29_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        24.0,
+        24.0,
+        24.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_30_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        40.0,
+        8.0,
+        16.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_30_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        40.0,
+        8.0,
+        16.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_31_r1.0",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        32.0,
+        56.0,
+        16.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T_31_r0.5",
+      "fila": "T",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        32.0,
+        56.0,
+        16.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_00_r1.0",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 1.0,
+      "interior0": [
+        56.0,
+        8.0,
+        24.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_00_r0.5",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 0.5,
+      "interior0": [
+        56.0,
+        8.0,
+        24.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_01_r1.0",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 1.0,
+      "interior0": [
+        40.0,
+        16.0,
+        24.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_01_r0.5",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 0.5,
+      "interior0": [
+        40.0,
+        16.0,
+        24.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_02_r1.0",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 1.0,
+      "interior0": [
+        8.0,
+        48.0,
+        40.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_02_r0.5",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 0.5,
+      "interior0": [
+        8.0,
+        48.0,
+        40.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_03_r1.0",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 1.0,
+      "interior0": [
+        56.0,
+        8.0,
+        16.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_03_r0.5",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 0.5,
+      "interior0": [
+        56.0,
+        8.0,
+        16.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_04_r1.0",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 1.0,
+      "interior0": [
+        16.0,
+        56.0,
+        56.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_04_r0.5",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 0.5,
+      "interior0": [
+        16.0,
+        56.0,
+        56.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_05_r1.0",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 1.0,
+      "interior0": [
+        48.0,
+        0.0,
+        48.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_05_r0.5",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 0.5,
+      "interior0": [
+        48.0,
+        0.0,
+        48.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_06_r1.0",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 1.0,
+      "interior0": [
+        48.0,
+        0.0,
+        56.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_06_r0.5",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 0.5,
+      "interior0": [
+        48.0,
+        0.0,
+        56.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_07_r1.0",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 1.0,
+      "interior0": [
+        32.0,
+        48.0,
+        56.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_07_r0.5",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 0.5,
+      "interior0": [
+        32.0,
+        48.0,
+        56.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_08_r1.0",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 1.0,
+      "interior0": [
+        40.0,
+        40.0,
+        56.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_08_r0.5",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 0.5,
+      "interior0": [
+        40.0,
+        40.0,
+        56.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_09_r1.0",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 1.0,
+      "interior0": [
+        24.0,
+        0.0,
+        0.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_09_r0.5",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 0.5,
+      "interior0": [
+        24.0,
+        0.0,
+        0.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_10_r1.0",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 1.0,
+      "interior0": [
+        8.0,
+        8.0,
+        32.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_10_r0.5",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 0.5,
+      "interior0": [
+        8.0,
+        8.0,
+        32.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_11_r1.0",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 1.0,
+      "interior0": [
+        16.0,
+        16.0,
+        40.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_11_r0.5",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 0.5,
+      "interior0": [
+        16.0,
+        16.0,
+        40.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_12_r1.0",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 1.0,
+      "interior0": [
+        16.0,
+        0.0,
+        32.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_12_r0.5",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 0.5,
+      "interior0": [
+        16.0,
+        0.0,
+        32.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_13_r1.0",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 1.0,
+      "interior0": [
+        32.0,
+        8.0,
+        56.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_13_r0.5",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 0.5,
+      "interior0": [
+        32.0,
+        8.0,
+        56.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_14_r1.0",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 1.0,
+      "interior0": [
+        48.0,
+        8.0,
+        48.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_14_r0.5",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 0.5,
+      "interior0": [
+        48.0,
+        8.0,
+        48.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_15_r1.0",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 1.0,
+      "interior0": [
+        56.0,
+        8.0,
+        8.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "T2_15_r0.5",
+      "fila": "T2",
+      "semilla": 2081,
+      "r": 0.5,
+      "interior0": [
+        56.0,
+        8.0,
+        8.0
+      ],
+      "interior": 8.0,
+      "buffer": 1.5
+    },
+    {
+      "id": "Z_00_r0.5",
+      "fila": "Z",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        16.0,
+        0.0,
+        40.0
+      ],
+      "interior": 8.0,
+      "buffer": 2.5
+    },
+    {
+      "id": "Z_01_r0.5",
+      "fila": "Z",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        16.0,
+        56.0,
+        32.0
+      ],
+      "interior": 8.0,
+      "buffer": 2.5
+    },
+    {
+      "id": "Z_02_r0.5",
+      "fila": "Z",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        40.0,
+        24.0,
+        16.0
+      ],
+      "interior": 8.0,
+      "buffer": 2.5
+    },
+    {
+      "id": "Z_03_r0.5",
+      "fila": "Z",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "interior": 8.0,
+      "buffer": 2.5
+    },
+    {
+      "id": "K_00_r1.0",
+      "fila": "K",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        56.0,
+        10.0,
+        36.0
+      ],
+      "interior": 4.0,
+      "buffer": 1.5,
+      "cara": {
+        "indice": 11833,
+        "esquina": [
+          56.0,
+          12.0,
+          36.0
+        ],
+        "ejes": [
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "id": "K_00_r0.5",
+      "fila": "K",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        56.0,
+        10.0,
+        36.0
+      ],
+      "interior": 4.0,
+      "buffer": 1.5,
+      "cara": {
+        "indice": 11833,
+        "esquina": [
+          56.0,
+          12.0,
+          36.0
+        ],
+        "ejes": [
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "id": "K_01_r1.0",
+      "fila": "K",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        24.0,
+        14.0,
+        8.0
+      ],
+      "interior": 4.0,
+      "buffer": 1.5,
+      "cara": {
+        "indice": 9794,
+        "esquina": [
+          24.0,
+          16.0,
+          8.0
+        ],
+        "ejes": [
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "id": "K_01_r0.5",
+      "fila": "K",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        24.0,
+        14.0,
+        8.0
+      ],
+      "interior": 4.0,
+      "buffer": 1.5,
+      "cara": {
+        "indice": 9794,
+        "esquina": [
+          24.0,
+          16.0,
+          8.0
+        ],
+        "ejes": [
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "id": "K_02_r1.0",
+      "fila": "K",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        18.0,
+        24.0,
+        0.0
+      ],
+      "interior": 4.0,
+      "buffer": 1.5,
+      "cara": {
+        "indice": 5472,
+        "esquina": [
+          20.0,
+          24.0,
+          0.0
+        ],
+        "ejes": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "K_02_r0.5",
+      "fila": "K",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        18.0,
+        24.0,
+        0.0
+      ],
+      "interior": 4.0,
+      "buffer": 1.5,
+      "cara": {
+        "indice": 5472,
+        "esquina": [
+          20.0,
+          24.0,
+          0.0
+        ],
+        "ejes": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "K_03_r1.0",
+      "fila": "K",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        60.0,
+        6.0,
+        4.0
+      ],
+      "interior": 4.0,
+      "buffer": 1.5,
+      "cara": {
+        "indice": 12065,
+        "esquina": [
+          60.0,
+          8.0,
+          4.0
+        ],
+        "ejes": [
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "id": "K_03_r0.5",
+      "fila": "K",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        60.0,
+        6.0,
+        4.0
+      ],
+      "interior": 4.0,
+      "buffer": 1.5,
+      "cara": {
+        "indice": 12065,
+        "esquina": [
+          60.0,
+          8.0,
+          4.0
+        ],
+        "ejes": [
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "id": "K_04_r1.0",
+      "fila": "K",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        4.0,
+        22.0,
+        4.0
+      ],
+      "interior": 4.0,
+      "buffer": 1.5,
+      "cara": {
+        "indice": 8545,
+        "esquina": [
+          4.0,
+          24.0,
+          4.0
+        ],
+        "ejes": [
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "id": "K_04_r0.5",
+      "fila": "K",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        4.0,
+        22.0,
+        4.0
+      ],
+      "interior": 4.0,
+      "buffer": 1.5,
+      "cara": {
+        "indice": 8545,
+        "esquina": [
+          4.0,
+          24.0,
+          4.0
+        ],
+        "ejes": [
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "id": "K_05_r1.0",
+      "fila": "K",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        0.0,
+        30.0,
+        48.0
+      ],
+      "interior": 4.0,
+      "buffer": 1.5,
+      "cara": {
+        "indice": 8332,
+        "esquina": [
+          0.0,
+          32.0,
+          48.0
+        ],
+        "ejes": [
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "id": "K_05_r0.5",
+      "fila": "K",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        0.0,
+        30.0,
+        48.0
+      ],
+      "interior": 4.0,
+      "buffer": 1.5,
+      "cara": {
+        "indice": 8332,
+        "esquina": [
+          0.0,
+          32.0,
+          48.0
+        ],
+        "ejes": [
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "id": "K_06_r1.0",
+      "fila": "K",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        44.0,
+        40.0,
+        54.0
+      ],
+      "interior": 4.0,
+      "buffer": 1.5,
+      "cara": {
+        "indice": 2990,
+        "esquina": [
+          44.0,
+          40.0,
+          56.0
+        ],
+        "ejes": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "K_06_r0.5",
+      "fila": "K",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        44.0,
+        40.0,
+        54.0
+      ],
+      "interior": 4.0,
+      "buffer": 1.5,
+      "cara": {
+        "indice": 2990,
+        "esquina": [
+          44.0,
+          40.0,
+          56.0
+        ],
+        "ejes": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "K_07_r1.0",
+      "fila": "K",
+      "semilla": 1049,
+      "r": 1.0,
+      "interior0": [
+        28.0,
+        24.0,
+        34.0
+      ],
+      "interior": 4.0,
+      "buffer": 1.5,
+      "cara": {
+        "indice": 1897,
+        "esquina": [
+          28.0,
+          24.0,
+          36.0
+        ],
+        "ejes": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "K_07_r0.5",
+      "fila": "K",
+      "semilla": 1049,
+      "r": 0.5,
+      "interior0": [
+        28.0,
+        24.0,
+        34.0
+      ],
+      "interior": 4.0,
+      "buffer": 1.5,
+      "cara": {
+        "indice": 1897,
+        "esquina": [
+          28.0,
+          24.0,
+          36.0
+        ],
+        "ejes": [
+          0,
+          1
+        ]
+      }
+    }
+  ]
+}

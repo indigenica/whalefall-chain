@@ -1,0 +1,57 @@
+{
+  "ventana_1049": [
+    6.5,
+    6.75,
+    7.0
+  ],
+  "ventana_2081": [
+    6.5,
+    6.75,
+    7.0
+  ],
+  "pruebas": {
+    "1049_N64_sub4": {
+      "persistentes": 434,
+      "ya_trazadas_en_semilla": 120,
+      "trazadas_por_lineal_mismo_tiempo": 130,
+      "fondo_misma_medida_otra_semilla": 4,
+      "total_negativo_semilla_normalizada": 156
+    },
+    "1049_N96_sub4": {
+      "persistentes": 434,
+      "ya_trazadas_en_semilla": 207,
+      "trazadas_por_lineal_mismo_tiempo": 291,
+      "fondo_misma_medida_otra_semilla": 14,
+      "total_negativo_semilla_normalizada": 341
+    },
+    "2081_N64_sub4": {
+      "persistentes": 422,
+      "ya_trazadas_en_semilla": 97,
+      "trazadas_por_lineal_mismo_tiempo": 110,
+      "fondo_misma_medida_otra_semilla": 6,
+      "total_negativo_semilla_normalizada": 135
+    },
+    "1049_N64_sub16": {
+      "persistentes": 434,
+      "ya_trazadas_en_semilla": 340,
+      "trazadas_por_lineal_mismo_tiempo": 424,
+      "fondo_misma_medida_otra_semilla": 35,
+      "total_negativo_semilla_normalizada": 866
+    },
+    "1049_N96_sub16": {
+      "persistentes": 434,
+      "ya_trazadas_en_semilla": 355,
+      "trazadas_por_lineal_mismo_tiempo": 426,
+      "fondo_misma_medida_otra_semilla": 39,
+      "total_negativo_semilla_normalizada": 1038
+    },
+    "2081_N96_sub16": {
+      "persistentes": 422,
+      "ya_trazadas_en_semilla": 333,
+      "trazadas_por_lineal_mismo_tiempo": 411,
+      "fondo_misma_medida_otra_semilla": 43,
+      "total_negativo_semilla_normalizada": 1027
+    }
+  },
+  "semillas_diferencia_en_malla_comun": 1.4901161193847656e-08
+}

@@ -60,8 +60,8 @@
   },
   "cadena_cierre/thermal.py": {
    "origin": "claude_dual/cadena_cierre_20261004/src/thermal.py",
-   "sha256": "a269230a3482beada60d7e7007752cb0443e691b32ee551ff964d6d64d2b9594",
-   "adapted": "unchanged copy"
+   "sha256": "566c1953547ed52bb919bd29c0484138ad6512637256b0bdc55be138d30a6242",
+   "adapted": "comment only (2026-12-08, commit f1b0c21): a 3-line note that T_rh_GeV is the stopping temperature, not the reheating one; no code change. Original sha256 a269230a3482beada60d7e7007752cb0443e691b32ee551ff964d6d64d2b9594"
   },
   "c45j_ltb/SHA256SUMS.txt": {
    "origin": "claude_dual/c45b/SHA256SUMS.txt",

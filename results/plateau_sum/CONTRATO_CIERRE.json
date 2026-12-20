@@ -57,9 +57,12 @@
   "U40": "PADRE_CALIENTE_NO_COHERENTE",
   "U41": "INCONCLUSO",
   "U42": "INCONCLUSO (informativo: desincron\u00eda externa)",
-  "U9": "CRECIMIENTO_GENUINO (dentro de la ventana \u2113 \u2264 5.66)"
+  "U9": "CRECIMIENTO_GENUINO (dentro de la ventana \u2113 \u2264 5.66)",
+  "S4w": "FUERA_DE_BANDA (MESETA_SENSIBLE: la capa vale solo con el polo)",
+  "U75": "W_GRAV_CAPA_CONDICIONADA (enmienda 1): m* = 1.94e+14 GeV con esta meseta; CRUCE_CONFIRMADO con el polo (3.32 m_\u03c7), XI_MODERADO (\u03be \u2208 [1/6 \u2212 0.05, 1/6 + 0.02]), MESETA_SENSIBLE (la suma da 1.94\u00d710\u00b9\u2074 GeV, \u221235 %)",
+  "U76": "XI0_CIERRA_FUERA_DE_BANDA: m* = 3.84 m_\u03c7 (\u03be = 0), 3.64 m_\u03c7 (\u03be = 1/12), 3.32 m_\u03c7 (\u03be = 1/6); la ventana de \u03be de la capa pasa a [0, 1/6 + 0.02] (pieza 13w, decisi\u00f3n del autor del 9 dic)"
  },
- "decisive_open_link": "10e: banda combinada preregistrada (U17e + U20b + U23 + U17f): rama viva con F \u2248 0.09\u20130.7 F\u2080 en todo el intervalo del colapso (X del universo \u2248 170\u2013320); hasta 0.85 F\u2080 con X \u2272 275 y hasta F\u2080 con X \u2272 194, este solo por forma; la extrapolaci\u00f3n \u221d \u2113 (X \u2248 195) cae en la frontera. Con la cota secundaria de supermasivos, 0.09\u20130.5 F\u2080 (0.7 F\u2080 con X \u2272 220). Materia oscura fr\u00eda dominada por el colapso; LISA solo si F\u2080 y sin la cota de supermasivos. La verosimilitud completa de Ly\u03b1 (U15c) permite los bordes 0.35\u20130.5 F\u2080, indistinguibles de CDM; con la poblaci\u00f3n medida, U15d: F0_EXCLUIDO_LYA_COMPLETO; BORDE_0.7_SOSTENIDO (F\u2080 excluido tambi\u00e9n con X \u2248 193; con X \u2248 320, 0.85 F\u2080 excluido y 0.7 F\u2080 permitido); las filas que pasan la puerta de cribado solo por forma (\u03b4A \u2273 0.34) quedan dudosas, no el X central (0.5 F\u2080, \u03b4A 0.29). La extrapolaci\u00f3n del colapso a \u2113 \u2248 90 (U19d, cuatro masas con 12 redes cada una): X_UNIV_INDECISO (entre 244 y 1367); con X\u2080 \u221d \u2113\u2081, lineal o en potencia, X \u2248 218, 273 y 556, todos > 194: F\u2080 queda fuera; el borde superior es 0.85 F\u2080 (X \u2272 275), 0.7 F\u2080 (X \u2248 320); U17g: BORDE_BAJA_A_0.35, 0.6 F\u2080 con X \u2248 400\u2013490, 0.5 F\u2080 en el X central (556) y 0.35 F\u2080 con X \u2248 900\u20131370. Abiertos: C de la isocurvatura",
+ "decisive_open_link": "Vigente (U19d + U17g + U15d + U23): en la extrapolaci\u00f3n central del colapso (X \u2248 556) F \u2248 0.06\u20130.5 F\u2080; sobre todo el intervalo de X, borde superior 0.35\u20130.85 F\u2080 y borde inferior 0.03\u20130.09 F\u2080 (superradiancia estelar). Historia: 10e: banda combinada preregistrada (U17e + U20b + U23 + U17f): rama viva con F \u2248 0.09\u20130.7 F\u2080 en todo el intervalo del colapso (X del universo \u2248 170\u2013320); hasta 0.85 F\u2080 con X \u2272 275 y hasta F\u2080 con X \u2272 194, este solo por forma; la extrapolaci\u00f3n \u221d \u2113 (X \u2248 195) cae en la frontera. Con la cota secundaria de supermasivos, 0.09\u20130.5 F\u2080 (0.7 F\u2080 con X \u2272 220). Materia oscura fr\u00eda dominada por el colapso; LISA solo si F\u2080 y sin la cota de supermasivos. La verosimilitud completa de Ly\u03b1 (U15c) permite los bordes 0.35\u20130.5 F\u2080, indistinguibles de CDM; con la poblaci\u00f3n medida, U15d: F0_EXCLUIDO_LYA_COMPLETO; BORDE_0.7_SOSTENIDO (F\u2080 excluido tambi\u00e9n con X \u2248 193; con X \u2248 320, 0.85 F\u2080 excluido y 0.7 F\u2080 permitido); las filas que pasan la puerta de cribado solo por forma (\u03b4A \u2273 0.34) quedan dudosas, no el X central (0.5 F\u2080, \u03b4A 0.29). La extrapolaci\u00f3n del colapso a \u2113 \u2248 90 (U19d, cuatro masas con 12 redes cada una): X_UNIV_INDECISO (entre 244 y 1367); con X\u2080 \u221d \u2113\u2081, lineal o en potencia, X \u2248 218, 273 y 556, todos > 194: F\u2080 queda fuera; el borde superior es 0.85 F\u2080 (X \u2272 275), 0.7 F\u2080 (X \u2248 320); U17g: BORDE_BAJA_A_0.35, 0.6 F\u2080 con X \u2248 400\u2013490, 0.5 F\u2080 en el X central (556) y 0.35 F\u2080 con X \u2248 900\u20131370. Abiertos: C de la isocurvatura",
  "measured_closure": "FALSADA_EN_FORMA_ACTUAL",
  "note_historical_labels": "S6 = FALSADA_EN_FORMA_ACTUAL es la puerta proxy antigua (antes de CLASS); el estado actual de la inferencia, con su grado de certeza, est\u00e1 en docs/ESTADO_ACTUAL.md",
  "requirement_on_source": {
@@ -134,10 +137,10 @@
    "open": "lanzamiento global inhomog\u00e9neo"
   },
   {
-   "link": "4 fase eterna (P_\u03b6 > 1) en la misma meseta",
-   "status": "PASS_EFFECTIVE_TOY \u00b7 D3 FR\u00c1GIL \u00b7 UV (b)",
-   "evidence": "U1-S2: \u03c7_et = 415.6 con el V0 com\u00fan; cota de planitud 1.20e-06/M_Pl; C45i FR\u00c1GIL; docs/literatura/NOTA_D3_UV.md",
-   "open": "protecci\u00f3n UV de la meseta (incompatible con las conjeturas de la ci\u00e9naga); medida (D9); islas (D12)"
+   "link": "4 rama del bolsillo: directa (por defecto) o fase eterna (P_\u03b6 > 1, opcional) en la misma meseta",
+   "status": "DIRECTA: D3 \u2248 7\u20138 M_Pl, como la meseta est\u00e1ndar \u00b7 ETERNA (opcional): PASS_EFFECTIVE_TOY \u00b7 D3 FR\u00c1GIL \u00b7 UV (b)",
+   "evidence": "rama directa: la meseta debe ser plana hasta el aterrizaje, \u03c7_max \u2212 \u03c7_fin \u2248 7.1 M_Pl en el hijo directo viable m\u00e1s bajo del padre de radiaci\u00f3n y 8.4 M_Pl en el universo de la receta (docs/informes/NOTA_MESETA_CIENAGA.md, docs/RECETA_UNIVERSO.md, docs/informes/NOTA_FASE_ETERNA_OPCIONAL.md); rama eterna, U1-S2: \u03c7_et = 415.6 con el V0 com\u00fan; cota de planitud 1.20e-06/M_Pl; C45i FR\u00c1GIL; docs/literatura/NOTA_D3_UV.md",
+   "open": "directa: rango super-Planckiano en tensi\u00f3n con la conjetura de distancia; eterna: protecci\u00f3n UV de la meseta (incompatible con las conjeturas de la ci\u00e9naga); qu\u00e9 rama nos alberga es la medida (D9); islas (D12) solo con la rama eterna"
   },
   {
    "link": "5 bolsillo: inflaci\u00f3n observable, fin, recalentamiento \u03c3, pivote",
@@ -148,8 +151,8 @@
   {
    "link": "6 \u03c7 \u2192 curvatura \u2192 ordenaci\u00f3n Q en RP\u00b3",
    "status": "PASS_CONNECTION",
-   "evidence": "data/cadena_cierre/contract.json (q_bridge); action/ (acci\u00f3n com\u00fan, residuos simb\u00f3licos nulos)",
-   "open": "Q espectador; normalizaci\u00f3n heredada"
+   "evidence": "data/cadena_cierre/contract.json (q_bridge); action/ (acci\u00f3n com\u00fan, residuos simb\u00f3licos nulos); U74: vac\u00edo can\u00f3nico de Q desde la inflaci\u00f3n, SUSTITUYE: N_Q = 2.11 e-folds (polo), frente a 2.37 con \u03b5 = 10\u207b\u00b3 heredado",
+   "open": "Q espectador; normalizaci\u00f3n cin\u00e9tica de Q tomada de la F de la cadena (F = \u221a(2Z_Q)\u00b7E), no derivada de la acci\u00f3n com\u00fan (U74)"
   },
   {
    "link": "7 red de cuerdas \u2124\u2082 (cicatrices)",
@@ -212,10 +215,45 @@
    "open": "SNR de LISA; verosimilitud CMB; minic\u00famulos (U14): MICROLENTE_ACOTA_f_MC, f_MC \u2272 0.55 con EROS-2 estricta"
   },
   {
-   "link": "12 islas \u2192 agujeros negros \u2192 descendencia (cierre del ciclo)",
+   "link": "12 islas \u2192 agujeros negros \u2192 descendencia (cierre del ciclo; solo si hay rama eterna)",
    "status": "OPEN_GEOMETRY",
    "evidence": "D12 (argumento, docs/evidencia/nacimiento_c45/INFORME_C45IJ.md \u00a74); data/cadena_cierre/contract.json",
    "open": "uni\u00f3n, radio cr\u00edtico, funci\u00f3n de masas"
   }
- ]
+ ],
+ "dark_layers": {
+  "W_grav": {
+   "role": "cierre m\u00ednimo",
+   "status": "FUERA_DE_BANDA (MESETA_SENSIBLE: la capa vale solo con el polo)",
+   "m_star_GeV": 194472455555249.1,
+   "m_star_over_mchi": 2.8498804518827305,
+   "conditions": {
+    "plateau": "pole",
+    "xi_window": [
+     0.0,
+     0.18666666666666665
+    ],
+    "assumed": [
+     "estabilidad por una paridad Z2 gauge",
+     "ning\u00fan acoplo no gravitatorio (ni con \u03c7, ni con el portal, ni con el Modelo Est\u00e1ndar)"
+    ],
+    "chosen": [
+     "especie escalar real",
+     "\u03be en [0, 1/6 + 0.02]: la capa cierra en todo el intervalo y \u03be fija m* entre 3.2 y 3.8 m_\u03c7 (U75b, U76); m* se calcula en \u03be = 1/6"
+    ]
+   },
+   "predictions": "ninguna propia: materia oscura fr\u00eda que solo se ve por la gravedad",
+   "evidence": "docs/informes/INFORME_U75.md (enmienda 1); results/u75b_proyeccion.json; chain/s4w_gravitatoria.py; docs/informes/INFORME_U76.md (\u03be = 0 y 1/12); results/u76_xi0.json"
+  },
+  "RP3": {
+   "role": "extensi\u00f3n predictiva",
+   "status": "CIERRE_ESTRECHO",
+   "conditions": [
+    "calidad de m_G (U70, NOTA_UV_MG_MODELO.md \u00a77)",
+    "extrapolaci\u00f3n de la red"
+   ],
+   "predictions": "banda de m_G, triplete O(3), supresi\u00f3n de Ly\u03b1 en el borde de F",
+   "evidence": "decisive_open_link"
+  }
+ }
 }

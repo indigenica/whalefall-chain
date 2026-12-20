@@ -176,12 +176,24 @@ def test_restart_move_and_rejoin():
         assert [len(c) for c in ch] == [250]
 
 
+def test_u75b_mode_frozen():
+    """U75b (W-grav layer, ESPEC_U75 enmienda 1): one mode of the crossing row, second-order adiabatic vacuum and projection,
+    reproduces results/u75b/modes.jsonl; the archived verdict is W_GRAV_CAPA_CONDICIONADA"""
+    import u75_wgrav_capa as M, u75b_proyeccion as B
+    s2p, parp, x0p = M.setup_pole(); M.PLAT["pole"] = dict(par=parp, after=M.U71_AFTER, x0=x0p, s2=s2p)
+    task = ("pole", 0.0, 3.1, 32, 16, 800.0, "main", 0.02, 4.0)
+    ref = next(json.loads(l) for l in (ROOT / "results" / "u75b" / "modes.jsonl").read_text().splitlines() if json.loads(l)["task"] == list(task))
+    _, b2, err = B.mode(task)
+    assert abs(b2 / ref["b2"] - 1) < 1e-4 and err < 1e-6   # scipy 1.17 vs 1.18: 4.7e-6 (see chain/check_reproduction.py)
+    assert json.loads((ROOT / "results" / "u75b_proyeccion.json").read_text())["verdict_U75b"] == "W_GRAV_CAPA_CONDICIONADA"
+
+
 # Las pruebas de código interno, que no se exporta a whalefall-chain (el solver de garganta de U39, por ejemplo), viven en
 # tests/internal_tests.py, que el manifiesto deja fuera. En whalefall se ejecutan aquí; en la exportación ese fichero no
 # está y no cuentan (no son pruebas omitidas, que con REQUIRE_ALL=1 serían un fallo).
 if (Path(__file__).resolve().parent / "internal_tests.py").exists():
     sys.path.insert(0, str(Path(__file__).resolve().parent))
-    from internal_tests import test_u39_centre_regularisation_guard  # noqa: E402,F401
+    from internal_tests import test_u39_centre_regularisation_guard, test_manifests_sha256  # noqa: E402,F401
 
 TESTS = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
 

@@ -1,0 +1,412 @@
+{
+  "G0": true,
+  "G1": true,
+  "tau_s": 5.5,
+  "G4": true,
+  "faltan": [],
+  "G2": {
+    "L_T": 45.638888888888886,
+    "L_Z": 45.638888888888886,
+    "rel": 0.0,
+    "jaccard": 1.0,
+    "pasa": true
+  },
+  "G3": {
+    "L_05": 333.7222222222222,
+    "L_10": 330.8333333333333,
+    "rel": 0.00865656733810545,
+    "pasa": true
+  },
+  "O1": {
+    "impares": 8,
+    "de": 8,
+    "caras": [
+      {
+        "cruces": 1,
+        "impar": true,
+        "holonomia_borde_fino": -1,
+        "brecha_min": 0.022320177406072617,
+        "r_media_brecha_amr": [
+          5.5694960735065004
+        ]
+      },
+      {
+        "cruces": 1,
+        "impar": true,
+        "holonomia_borde_fino": -1,
+        "brecha_min": 0.011876517906785011,
+        "r_media_brecha_amr": [
+          5.291835460998546
+        ]
+      },
+      {
+        "cruces": 1,
+        "impar": true,
+        "holonomia_borde_fino": -1,
+        "brecha_min": 0.027694392949342728,
+        "r_media_brecha_amr": [
+          4.1512572735929005
+        ]
+      },
+      {
+        "cruces": 1,
+        "impar": true,
+        "holonomia_borde_fino": -1,
+        "brecha_min": 0.020116986706852913,
+        "r_media_brecha_amr": [
+          4.378543406043639
+        ]
+      },
+      {
+        "cruces": 1,
+        "impar": true,
+        "holonomia_borde_fino": -1,
+        "brecha_min": 0.014939381740987301,
+        "r_media_brecha_amr": [
+          3.6249295752556274
+        ]
+      },
+      {
+        "cruces": 1,
+        "impar": true,
+        "holonomia_borde_fino": -1,
+        "brecha_min": 0.004691320937126875,
+        "r_media_brecha_amr": [
+          7.930965885261803
+        ]
+      },
+      {
+        "cruces": 1,
+        "impar": true,
+        "holonomia_borde_fino": -1,
+        "brecha_min": 0.01087753102183342,
+        "r_media_brecha_amr": [
+          5.432440016193737
+        ]
+      },
+      {
+        "cruces": 1,
+        "impar": true,
+        "holonomia_borde_fino": -1,
+        "brecha_min": 0.027194904163479805,
+        "r_media_brecha_amr": [
+          3.827270098755021
+        ]
+      }
+    ],
+    "veredicto": "NÚCLEOS RESUELTOS"
+  },
+  "O2": {
+    "xi_H": 0.05463557304663075,
+    "ic68": [
+      0.04747301040733963,
+      0.061691174750508435
+    ],
+    "xi_t": 0.09712990763845465,
+    "n_teselas": 32,
+    "ell": 3.5891067552051688,
+    "veredicto": "NACIMIENTO DISPERSO"
+  },
+  "O3": {
+    "xi_H": 0.06542261976434409,
+    "ic68": [
+      0.05724592920850573,
+      0.07365533747682758
+    ],
+    "xi_t": 0.11630687958105615,
+    "n_teselas": 16,
+    "ell": 3.5891067552051688
+  },
+  "O4": {
+    "T_00_r0.5": {
+      "total_cerca": 696.727224737684,
+      "total_lejos": 215790.14979329985,
+      "goldstone_cerca": 71.41997427214905,
+      "goldstone_lejos": 3673.3940432500663,
+      "nodos_cerca": 146127,
+      "nodos_lejos": 6931761,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_01_r0.5": {
+      "total_cerca": 119.58980185179571,
+      "total_lejos": 212585.24991418593,
+      "goldstone_cerca": 14.04655925010503,
+      "goldstone_lejos": 2308.156083907689,
+      "nodos_cerca": 11005,
+      "nodos_lejos": 7066883,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_02_r0.5": {
+      "total_cerca": 96.51112578803317,
+      "total_lejos": 219240.03805117356,
+      "goldstone_cerca": 9.493421305170632,
+      "goldstone_lejos": 3585.42611710899,
+      "nodos_cerca": 23038,
+      "nodos_lejos": 7054850,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_03_r0.5": {
+      "total_cerca": 1882.9812715485573,
+      "total_lejos": 214527.79319087704,
+      "goldstone_cerca": 168.5391115015901,
+      "goldstone_lejos": 5938.522504215563,
+      "nodos_cerca": 108433,
+      "nodos_lejos": 6969455,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_04_r0.5": {
+      "total_cerca": 1235.8169601944728,
+      "total_lejos": 253490.5912505121,
+      "goldstone_cerca": 153.85611949406626,
+      "goldstone_lejos": 5029.709470013107,
+      "nodos_cerca": 191170,
+      "nodos_lejos": 6886718,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_05_r0.5": {
+      "total_cerca": 658.5974152402788,
+      "total_lejos": 227247.2051528324,
+      "goldstone_cerca": 96.21820912740189,
+      "goldstone_lejos": 5450.002111399576,
+      "nodos_cerca": 52030,
+      "nodos_lejos": 7025858,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_06_r0.5": {
+      "total_cerca": 828.2612442025725,
+      "total_lejos": 183021.3974231153,
+      "goldstone_cerca": 134.47067897081973,
+      "goldstone_lejos": 5539.160319156619,
+      "nodos_cerca": 26467,
+      "nodos_lejos": 7051421,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_07_r0.5": {
+      "total_cerca": 1221.0403627166477,
+      "total_lejos": 207587.50270065886,
+      "goldstone_cerca": 112.48706944182496,
+      "goldstone_lejos": 5076.975867707864,
+      "nodos_cerca": 98036,
+      "nodos_lejos": 6979852,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_08_r0.5": {
+      "total_cerca": 590.0756330799674,
+      "total_lejos": 243481.60027112643,
+      "goldstone_cerca": 74.1895334402145,
+      "goldstone_lejos": 4172.367151344622,
+      "nodos_cerca": 51163,
+      "nodos_lejos": 7026725,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_09_r0.5": {
+      "total_cerca": 1139.1158948362604,
+      "total_lejos": 236422.73496979763,
+      "goldstone_cerca": 107.52987704682609,
+      "goldstone_lejos": 5851.955948575023,
+      "nodos_cerca": 77499,
+      "nodos_lejos": 7000389,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_10_r0.5": {
+      "total_cerca": 272.09477506878477,
+      "total_lejos": 204812.23234803797,
+      "goldstone_cerca": 41.444708778790236,
+      "goldstone_lejos": 9212.145015746028,
+      "nodos_cerca": 6127,
+      "nodos_lejos": 7071761,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_11_r0.5": {
+      "total_cerca": 1939.0475067026277,
+      "total_lejos": 222408.3468051383,
+      "goldstone_cerca": 166.99847289795548,
+      "goldstone_lejos": 3462.736835164562,
+      "nodos_cerca": 83989,
+      "nodos_lejos": 6993899,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_12_r0.5": {
+      "total_cerca": 1902.5459896563746,
+      "total_lejos": 214768.6531178425,
+      "goldstone_cerca": 166.6555475862817,
+      "goldstone_lejos": 7367.774927566014,
+      "nodos_cerca": 86147,
+      "nodos_lejos": 6991741,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_13_r0.5": {
+      "total_cerca": 3456.0553126659224,
+      "total_lejos": 228228.07053308908,
+      "goldstone_cerca": 512.7218608793539,
+      "goldstone_lejos": 8560.621999791312,
+      "nodos_cerca": 109137,
+      "nodos_lejos": 6968751,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_14_r0.5": {
+      "total_cerca": 788.1398017692495,
+      "total_lejos": 200465.50340005793,
+      "goldstone_cerca": 122.95148329395406,
+      "goldstone_lejos": 4614.663859094312,
+      "nodos_cerca": 38238,
+      "nodos_lejos": 7039650,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_15_r0.5": {
+      "total_cerca": 224.7029490245297,
+      "total_lejos": 193947.7989634044,
+      "goldstone_cerca": 33.07607975795777,
+      "goldstone_lejos": 3398.9173633064293,
+      "nodos_cerca": 9964,
+      "nodos_lejos": 7067924,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_16_r0.5": {
+      "total_cerca": 932.6210302327067,
+      "total_lejos": 220871.28400163178,
+      "goldstone_cerca": 147.35879933565965,
+      "goldstone_lejos": 5731.5546946983295,
+      "nodos_cerca": 23424,
+      "nodos_lejos": 7054464,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_17_r0.5": {
+      "total_cerca": 302.618730966141,
+      "total_lejos": 212562.61451099315,
+      "goldstone_cerca": 41.609329455808854,
+      "goldstone_lejos": 3224.014099628979,
+      "nodos_cerca": 27913,
+      "nodos_lejos": 7049975,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_18_r0.5": {
+      "total_cerca": 528.8987629879456,
+      "total_lejos": 219686.58656585286,
+      "goldstone_cerca": 68.61096596681334,
+      "goldstone_lejos": 5223.877176869954,
+      "nodos_cerca": 70034,
+      "nodos_lejos": 7007854,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_19_r0.5": {
+      "total_cerca": 415.9500003132595,
+      "total_lejos": 205222.37251986857,
+      "goldstone_cerca": 38.98473559450025,
+      "goldstone_lejos": 4152.146207214819,
+      "nodos_cerca": 35569,
+      "nodos_lejos": 7042319,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_20_r0.5": {
+      "total_cerca": 302.90825275918394,
+      "total_lejos": 224510.16215399216,
+      "goldstone_cerca": 40.36487188992847,
+      "goldstone_lejos": 5266.328781195826,
+      "nodos_cerca": 23317,
+      "nodos_lejos": 7054571,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_21_r0.5": {
+      "total_cerca": 754.5155283263725,
+      "total_lejos": 204583.51819095472,
+      "goldstone_cerca": 74.81158110299005,
+      "goldstone_lejos": 6141.263729065022,
+      "nodos_cerca": 77177,
+      "nodos_lejos": 7000711,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_22_r0.5": {
+      "total_cerca": 1676.058587807065,
+      "total_lejos": 211431.56698362762,
+      "goldstone_cerca": 183.57287080568312,
+      "goldstone_lejos": 6165.108025154253,
+      "nodos_cerca": 136209,
+      "nodos_lejos": 6941679,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_23_r0.5": {
+      "total_cerca": 1123.9928602218208,
+      "total_lejos": 200037.96197776386,
+      "goldstone_cerca": 159.22970245821332,
+      "goldstone_lejos": 6852.36757607982,
+      "nodos_cerca": 70373,
+      "nodos_lejos": 7007515,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_24_r0.5": {
+      "total_cerca": 0.0,
+      "total_lejos": 209608.13523734483,
+      "goldstone_cerca": 0.0,
+      "goldstone_lejos": 4230.889615121444,
+      "nodos_cerca": 0,
+      "nodos_lejos": 7077888,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_25_r0.5": {
+      "total_cerca": 1575.3923749080072,
+      "total_lejos": 187047.27000606386,
+      "goldstone_cerca": 224.74161939970293,
+      "goldstone_lejos": 7433.700874467802,
+      "nodos_cerca": 76073,
+      "nodos_lejos": 7001815,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_26_r0.5": {
+      "total_cerca": 1873.2777177736502,
+      "total_lejos": 206001.04212048673,
+      "goldstone_cerca": 156.76134942887325,
+      "goldstone_lejos": 5405.868608119876,
+      "nodos_cerca": 126852,
+      "nodos_lejos": 6951036,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_27_r0.5": {
+      "total_cerca": 712.8261088399665,
+      "total_lejos": 202846.87660313695,
+      "goldstone_cerca": 77.10081799690626,
+      "goldstone_lejos": 3845.979372115197,
+      "nodos_cerca": 88953,
+      "nodos_lejos": 6988935,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_28_r0.5": {
+      "total_cerca": 60.156454814271655,
+      "total_lejos": 211280.92989980165,
+      "goldstone_cerca": 4.924895585534706,
+      "goldstone_lejos": 2460.8861932227387,
+      "nodos_cerca": 24878,
+      "nodos_lejos": 7053010,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_29_r0.5": {
+      "total_cerca": 687.0477759852162,
+      "total_lejos": 222994.69417884285,
+      "goldstone_cerca": 99.50968265753765,
+      "goldstone_lejos": 4363.485458849926,
+      "nodos_cerca": 29207,
+      "nodos_lejos": 7048681,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_30_r0.5": {
+      "total_cerca": 123.28154479562194,
+      "total_lejos": 209533.78147165984,
+      "goldstone_cerca": 16.286493889090554,
+      "goldstone_lejos": 5132.401031271576,
+      "nodos_cerca": 13654,
+      "nodos_lejos": 7064234,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    },
+    "T_31_r0.5": {
+      "total_cerca": 2375.24520115847,
+      "total_lejos": 200752.1634731046,
+      "goldstone_cerca": 283.8312160214624,
+      "goldstone_lejos": 6695.030627633077,
+      "nodos_cerca": 129960,
+      "nodos_lejos": 6947928,
+      "unidades": "suma de densidades físicas por nodo (multiplicar por dx^3 para volumen comóvil)"
+    }
+  },
+  "O5": "CUBIERTO POR U67c (OLVIDA): la abundancia no cambia",
+  "veredicto": "NÚCLEOS RESUELTOS · NACIMIENTO DISPERSO"
+}

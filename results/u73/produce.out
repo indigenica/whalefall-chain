@@ -1,0 +1,487 @@
+nohup: ignoring input
+{
+  "interpolacion_error": 1.4432899320127035e-15,
+  "vacio": 0,
+  "par": 192,
+  "anillo": {
+    "L_c": 11.733333333333334,
+    "2piR": 12.566370614359172,
+    "rel": -0.06629100052754722
+  },
+  "pasa": true
+}
+grueso s1049 N128 tau=5.00 guardado (20 s)
+grueso s1049 N128 tau=5.50 guardado (31 s)
+grueso s1049 N192 tau=5.00 guardado (64 s)
+grueso s1049 N192 tau=5.50 guardado (101 s)
+grueso s2081 N128 tau=5.00 guardado (19 s)
+grueso s2081 N128 tau=5.50 guardado (30 s)
+grueso s2081 N192 tau=5.00 guardado (64 s)
+grueso s2081 N192 tau=5.50 guardado (102 s)
+{'tau_s': 5.5, '1049': 0.00028598959288023086, '2081': 0.00027115787211976904, 'pasa': True}
+116 parches escritos (tau_s=5.5).
+2026-12-08 20:55:28 parche K_00_r1.0
+  K_00_r1.0 tau=6.00 n_plaq=101 xi_H=0.1062 (9 s)
+  K_00_r1.0 tau=6.25 n_plaq=91 xi_H=0.1433 (13 s)
+  K_00_r1.0 tau=6.50 n_plaq=82 xi_H=0.2002 (17 s)
+2026-12-08 20:55:53 parche K_01_r1.0
+  K_01_r1.0 tau=6.00 n_plaq=131 xi_H=0.1378 (9 s)
+  K_01_r1.0 tau=6.25 n_plaq=113 xi_H=0.1779 (13 s)
+  K_01_r1.0 tau=6.50 n_plaq=94 xi_H=0.2295 (17 s)
+2026-12-08 20:56:09 parche K_02_r1.0
+  K_02_r1.0 tau=6.00 n_plaq=103 xi_H=0.1083 (9 s)
+  K_02_r1.0 tau=6.25 n_plaq=90 xi_H=0.1417 (13 s)
+  K_02_r1.0 tau=6.50 n_plaq=80 xi_H=0.1953 (17 s)
+2026-12-08 20:56:27 parche K_03_r1.0
+  K_03_r1.0 tau=6.00 n_plaq=117 xi_H=0.1231 (10 s)
+  K_03_r1.0 tau=6.25 n_plaq=106 xi_H=0.1669 (15 s)
+  K_03_r1.0 tau=6.50 n_plaq=94 xi_H=0.2295 (19 s)
+2026-12-08 20:56:46 parche K_04_r1.0
+  K_04_r1.0 tau=6.00 n_plaq=117 xi_H=0.1231 (8 s)
+  K_04_r1.0 tau=6.25 n_plaq=105 xi_H=0.1653 (12 s)
+  K_04_r1.0 tau=6.50 n_plaq=93 xi_H=0.2271 (16 s)
+2026-12-08 20:57:02 parche K_05_r1.0
+  K_05_r1.0 tau=6.00 n_plaq=140 xi_H=0.1472 (10 s)
+  K_05_r1.0 tau=6.25 n_plaq=126 xi_H=0.1984 (15 s)
+  K_05_r1.0 tau=6.50 n_plaq=115 xi_H=0.2808 (19 s)
+2026-12-08 20:57:21 parche K_06_r1.0
+  K_06_r1.0 tau=6.00 n_plaq=100 xi_H=0.1052 (10 s)
+  K_06_r1.0 tau=6.25 n_plaq=88 xi_H=0.1385 (14 s)
+  K_06_r1.0 tau=6.50 n_plaq=77 xi_H=0.1880 (18 s)
+2026-12-08 20:57:38 parche K_07_r1.0
+  K_07_r1.0 tau=6.00 n_plaq=97 xi_H=0.1020 (9 s)
+  K_07_r1.0 tau=6.25 n_plaq=89 xi_H=0.1401 (13 s)
+  K_07_r1.0 tau=6.50 n_plaq=79 xi_H=0.1929 (17 s)
+2026-12-08 20:57:55 parche T_00_r1.0
+  T_00_r1.0 tau=6.00 n_plaq=533 xi_H=0.0940 (28 s)
+  T_00_r1.0 tau=6.25 n_plaq=479 xi_H=0.1090 (44 s)
+  T_00_r1.0 tau=6.50 n_plaq=425 xi_H=0.1257 (59 s)
+2026-12-08 20:58:54 parche T_01_r1.0
+  T_01_r1.0 tau=6.00 n_plaq=57 xi_H=0.0101 (28 s)
+  T_01_r1.0 tau=6.25 n_plaq=44 xi_H=0.0100 (44 s)
+  T_01_r1.0 tau=6.50 n_plaq=31 xi_H=0.0092 (58 s)
+2026-12-08 20:59:52 parche T_02_r1.0
+  T_02_r1.0 tau=6.00 n_plaq=126 xi_H=0.0222 (27 s)
+  T_02_r1.0 tau=6.25 n_plaq=97 xi_H=0.0221 (42 s)
+  T_02_r1.0 tau=6.50 n_plaq=68 xi_H=0.0201 (57 s)
+2026-12-08 21:00:49 parche T_03_r1.0
+  T_03_r1.0 tau=6.00 n_plaq=373 xi_H=0.0658 (27 s)
+  T_03_r1.0 tau=6.25 n_plaq=323 xi_H=0.0735 (42 s)
+  T_03_r1.0 tau=6.50 n_plaq=292 xi_H=0.0863 (57 s)
+2026-12-08 21:01:46 parche T_04_r1.0
+  T_04_r1.0 tau=6.00 n_plaq=750 xi_H=0.1322 (27 s)
+  T_04_r1.0 tau=6.25 n_plaq=647 xi_H=0.1472 (42 s)
+  T_04_r1.0 tau=6.50 n_plaq=584 xi_H=0.1727 (57 s)
+2026-12-08 21:02:43 parche T_05_r1.0
+  T_05_r1.0 tau=6.00 n_plaq=207 xi_H=0.0365 (28 s)
+  T_05_r1.0 tau=6.25 n_plaq=183 xi_H=0.0416 (44 s)
+  T_05_r1.0 tau=6.50 n_plaq=160 xi_H=0.0473 (60 s)
+2026-12-08 21:03:43 parche T_06_r1.0
+  T_06_r1.0 tau=6.00 n_plaq=111 xi_H=0.0196 (29 s)
+  T_06_r1.0 tau=6.25 n_plaq=95 xi_H=0.0216 (45 s)
+  T_06_r1.0 tau=6.50 n_plaq=80 xi_H=0.0237 (60 s)
+2026-12-08 21:04:43 parche T_07_r1.0
+  T_07_r1.0 tau=6.00 n_plaq=344 xi_H=0.0607 (28 s)
+  T_07_r1.0 tau=6.25 n_plaq=313 xi_H=0.0712 (43 s)
+  T_07_r1.0 tau=6.50 n_plaq=280 xi_H=0.0828 (58 s)
+2026-12-08 21:05:41 parche T_08_r1.0
+  T_08_r1.0 tau=6.00 n_plaq=169 xi_H=0.0298 (28 s)
+  T_08_r1.0 tau=6.25 n_plaq=150 xi_H=0.0341 (43 s)
+  T_08_r1.0 tau=6.50 n_plaq=139 xi_H=0.0411 (59 s)
+2026-12-08 21:06:40 parche T_09_r1.0
+  T_09_r1.0 tau=6.00 n_plaq=376 xi_H=0.0663 (26 s)
+  T_09_r1.0 tau=6.25 n_plaq=317 xi_H=0.0721 (41 s)
+  T_09_r1.0 tau=6.50 n_plaq=218 xi_H=0.0645 (57 s)
+2026-12-08 21:07:37 parche T_10_r1.0
+  T_10_r1.0 tau=6.00 n_plaq=73 xi_H=0.0129 (27 s)
+  T_10_r1.0 tau=6.25 n_plaq=44 xi_H=0.0100 (42 s)
+  T_10_r1.0 tau=6.50 n_plaq=12 xi_H=0.0035 (57 s)
+2026-12-08 21:08:34 parche T_11_r1.0
+  T_11_r1.0 tau=6.00 n_plaq=294 xi_H=0.0518 (27 s)
+  T_11_r1.0 tau=6.25 n_plaq=268 xi_H=0.0610 (41 s)
+  T_11_r1.0 tau=6.50 n_plaq=242 xi_H=0.0716 (55 s)
+2026-12-08 21:09:29 parche T_12_r1.0
+  T_12_r1.0 tau=6.00 n_plaq=306 xi_H=0.0540 (28 s)
+  T_12_r1.0 tau=6.25 n_plaq=274 xi_H=0.0623 (43 s)
+  T_12_r1.0 tau=6.50 n_plaq=253 xi_H=0.0748 (59 s)
+2026-12-08 21:10:28 parche T_13_r1.0
+  T_13_r1.0 tau=6.00 n_plaq=420 xi_H=0.0741 (30 s)
+  T_13_r1.0 tau=6.25 n_plaq=363 xi_H=0.0826 (47 s)
+  T_13_r1.0 tau=6.50 n_plaq=319 xi_H=0.0943 (63 s)
+2026-12-08 21:11:31 parche T_14_r1.0
+  T_14_r1.0 tau=6.00 n_plaq=193 xi_H=0.0340 (30 s)
+  T_14_r1.0 tau=6.25 n_plaq=135 xi_H=0.0307 (46 s)
+  T_14_r1.0 tau=6.50 n_plaq=102 xi_H=0.0302 (62 s)
+2026-12-08 21:12:33 parche T_15_r1.0
+  T_15_r1.0 tau=6.00 n_plaq=77 xi_H=0.0136 (36 s)
+  T_15_r1.0 tau=6.25 n_plaq=61 xi_H=0.0139 (83 s)
+  T_15_r1.0 tau=6.50 n_plaq=37 xi_H=0.0109 (132 s)
+2026-12-08 21:14:45 parche T_16_r1.0
+  T_16_r1.0 tau=6.00 n_plaq=90 xi_H=0.0159 (89 s)
+  T_16_r1.0 tau=6.25 n_plaq=79 xi_H=0.0180 (136 s)
+  T_16_r1.0 tau=6.50 n_plaq=69 xi_H=0.0204 (183 s)
+2026-12-08 21:17:48 parche T_17_r1.0
+  T_17_r1.0 tau=6.00 n_plaq=133 xi_H=0.0235 (87 s)
+  T_17_r1.0 tau=6.25 n_plaq=107 xi_H=0.0243 (131 s)
+  T_17_r1.0 tau=6.50 n_plaq=83 xi_H=0.0245 (176 s)
+2026-12-08 21:20:44 parche T_18_r1.0
+  T_18_r1.0 tau=6.00 n_plaq=267 xi_H=0.0471 (81 s)
+  T_18_r1.0 tau=6.25 n_plaq=223 xi_H=0.0507 (126 s)
+  T_18_r1.0 tau=6.50 n_plaq=178 xi_H=0.0526 (170 s)
+2026-12-08 21:23:35 parche T_19_r1.0
+  T_19_r1.0 tau=6.00 n_plaq=234 xi_H=0.0413 (82 s)
+  T_19_r1.0 tau=6.25 n_plaq=137 xi_H=0.0312 (127 s)
+  T_19_r1.0 tau=6.50 n_plaq=105 xi_H=0.0310 (172 s)
+2026-12-08 21:26:26 parche T_20_r1.0
+  T_20_r1.0 tau=6.00 n_plaq=122 xi_H=0.0215 (84 s)
+  T_20_r1.0 tau=6.25 n_plaq=87 xi_H=0.0198 (130 s)
+  T_20_r1.0 tau=6.50 n_plaq=71 xi_H=0.0210 (174 s)
+2026-12-08 21:29:21 parche T_21_r1.0
+  T_21_r1.0 tau=6.00 n_plaq=291 xi_H=0.0513 (84 s)
+  T_21_r1.0 tau=6.25 n_plaq=243 xi_H=0.0553 (130 s)
+  T_21_r1.0 tau=6.50 n_plaq=216 xi_H=0.0639 (174 s)
+2026-12-08 21:32:15 parche T_22_r1.0
+  T_22_r1.0 tau=6.00 n_plaq=465 xi_H=0.0820 (82 s)
+  T_22_r1.0 tau=6.25 n_plaq=423 xi_H=0.0962 (127 s)
+  T_22_r1.0 tau=6.50 n_plaq=389 xi_H=0.1150 (171 s)
+2026-12-08 21:35:06 parche T_23_r1.0
+  T_23_r1.0 tau=6.00 n_plaq=241 xi_H=0.0425 (82 s)
+  T_23_r1.0 tau=6.25 n_plaq=226 xi_H=0.0514 (129 s)
+  T_23_r1.0 tau=6.50 n_plaq=212 xi_H=0.0627 (176 s)
+2026-12-08 21:38:02 parche T_24_r1.0
+  T_24_r1.0 tau=6.00 n_plaq=0 xi_H=0.0000 (82 s)
+  T_24_r1.0 tau=6.25 n_plaq=0 xi_H=0.0000 (126 s)
+  T_24_r1.0 tau=6.50 n_plaq=0 xi_H=0.0000 (170 s)
+2026-12-08 21:40:53 parche T_25_r1.0
+  T_25_r1.0 tau=6.00 n_plaq=348 xi_H=0.0614 (83 s)
+  T_25_r1.0 tau=6.25 n_plaq=271 xi_H=0.0616 (127 s)
+  T_25_r1.0 tau=6.50 n_plaq=211 xi_H=0.0624 (170 s)
+2026-12-08 21:43:43 parche T_26_r1.0
+  T_26_r1.0 tau=6.00 n_plaq=451 xi_H=0.0795 (82 s)
+  T_26_r1.0 tau=6.25 n_plaq=380 xi_H=0.0864 (128 s)
+  T_26_r1.0 tau=6.50 n_plaq=339 xi_H=0.1002 (173 s)
+2026-12-08 21:46:36 parche T_27_r1.0
+  T_27_r1.0 tau=6.00 n_plaq=334 xi_H=0.0589 (79 s)
+  T_27_r1.0 tau=6.25 n_plaq=298 xi_H=0.0678 (123 s)
+  T_27_r1.0 tau=6.50 n_plaq=270 xi_H=0.0798 (169 s)
+2026-12-08 21:49:25 parche T_28_r1.0
+  T_28_r1.0 tau=6.00 n_plaq=118 xi_H=0.0208 (82 s)
+  T_28_r1.0 tau=6.25 n_plaq=94 xi_H=0.0214 (127 s)
+  T_28_r1.0 tau=6.50 n_plaq=70 xi_H=0.0207 (172 s)
+2026-12-08 21:52:17 parche T_29_r1.0
+  T_29_r1.0 tau=6.00 n_plaq=121 xi_H=0.0213 (80 s)
+  T_29_r1.0 tau=6.25 n_plaq=102 xi_H=0.0232 (127 s)
+  T_29_r1.0 tau=6.50 n_plaq=84 xi_H=0.0248 (173 s)
+2026-12-08 21:55:11 parche T_30_r1.0
+  T_30_r1.0 tau=6.00 n_plaq=66 xi_H=0.0116 (89 s)
+  T_30_r1.0 tau=6.25 n_plaq=53 xi_H=0.0121 (134 s)
+  T_30_r1.0 tau=6.50 n_plaq=40 xi_H=0.0118 (177 s)
+2026-12-08 21:58:08 parche T_31_r1.0
+  T_31_r1.0 tau=6.00 n_plaq=479 xi_H=0.0845 (80 s)
+  T_31_r1.0 tau=6.25 n_plaq=436 xi_H=0.0992 (123 s)
+  T_31_r1.0 tau=6.50 n_plaq=376 xi_H=0.1112 (166 s)
+2026-12-08 22:00:55 parche K_00_r0.5
+  K_00_r0.5 tau=6.00 n_plaq=201 xi_H=0.1031 (238 s)
+  K_00_r0.5 tau=6.25 n_plaq=182 xi_H=0.1393 (368 s)
+  K_00_r0.5 tau=6.50 n_plaq=163 xi_H=0.1928 (495 s)
+2026-12-08 22:09:10 parche K_01_r0.5
+  K_01_r0.5 tau=6.00 n_plaq=265 xi_H=0.1359 (230 s)
+  K_01_r0.5 tau=6.25 n_plaq=225 xi_H=0.1722 (353 s)
+  K_01_r0.5 tau=6.50 n_plaq=191 xi_H=0.2259 (476 s)
+2026-12-08 22:17:06 parche K_02_r0.5
+  K_02_r0.5 tau=6.00 n_plaq=205 xi_H=0.1051 (233 s)
+  K_02_r0.5 tau=6.25 n_plaq=182 xi_H=0.1393 (355 s)
+  K_02_r0.5 tau=6.50 n_plaq=163 xi_H=0.1928 (478 s)
+2026-12-08 22:25:04 parche K_03_r0.5
+  K_03_r0.5 tau=6.00 n_plaq=235 xi_H=0.1205 (229 s)
+  K_03_r0.5 tau=6.25 n_plaq=212 xi_H=0.1622 (353 s)
+  K_03_r0.5 tau=6.50 n_plaq=191 xi_H=0.2259 (477 s)
+2026-12-08 22:33:01 parche K_04_r0.5
+  K_04_r0.5 tau=6.00 n_plaq=233 xi_H=0.1195 (230 s)
+  K_04_r0.5 tau=6.25 n_plaq=208 xi_H=0.1592 (354 s)
+  K_04_r0.5 tau=6.50 n_plaq=183 xi_H=0.2164 (475 s)
+2026-12-08 22:40:56 parche K_05_r0.5
+  K_05_r0.5 tau=6.00 n_plaq=280 xi_H=0.1436 (229 s)
+  K_05_r0.5 tau=6.25 n_plaq=252 xi_H=0.1929 (352 s)
+  K_05_r0.5 tau=6.50 n_plaq=228 xi_H=0.2697 (476 s)
+2026-12-08 22:48:52 parche K_06_r0.5
+  K_06_r0.5 tau=6.00 n_plaq=200 xi_H=0.1025 (229 s)
+  K_06_r0.5 tau=6.25 n_plaq=176 xi_H=0.1347 (355 s)
+  K_06_r0.5 tau=6.50 n_plaq=155 xi_H=0.1833 (479 s)
+2026-12-08 22:56:51 parche K_07_r0.5
+  K_07_r0.5 tau=6.00 n_plaq=194 xi_H=0.0995 (237 s)
+  K_07_r0.5 tau=6.25 n_plaq=176 xi_H=0.1347 (363 s)
+  K_07_r0.5 tau=6.50 n_plaq=158 xi_H=0.1869 (495 s)
+2026-12-08 23:05:06 parche T_00_r0.5
+  T_00_r0.5 tau=6.00 n_plaq=1071 xi_H=0.0931 (814 s)
+  T_00_r0.5 tau=6.25 n_plaq=963 xi_H=0.1079 (1272 s)
+  T_00_r0.5 tau=6.50 n_plaq=855 xi_H=0.1244 (1724 s)
+2026-12-08 23:33:50 parche T_01_r0.5
+  T_01_r0.5 tau=6.00 n_plaq=116 xi_H=0.0101 (815 s)
+  T_01_r0.5 tau=6.25 n_plaq=89 xi_H=0.0100 (1271 s)
+  T_01_r0.5 tau=6.50 n_plaq=62 xi_H=0.0090 (1720 s)
+2026-12-09 00:02:31 parche T_02_r0.5
+  T_02_r0.5 tau=6.00 n_plaq=251 xi_H=0.0218 (835 s)
+  T_02_r0.5 tau=6.25 n_plaq=194 xi_H=0.0217 (1069 s)
+  T_02_r0.5 tau=6.50 n_plaq=136 xi_H=0.0198 (1277 s)
+2026-12-09 00:23:48 parche T_03_r0.5
+  T_03_r0.5 tau=6.00 n_plaq=737 xi_H=0.0641 (377 s)
+  T_03_r0.5 tau=6.25 n_plaq=648 xi_H=0.0726 (591 s)
+  T_03_r0.5 tau=6.50 n_plaq=590 xi_H=0.0859 (802 s)
+2026-12-09 00:37:10 parche T_04_r0.5
+  T_04_r0.5 tau=6.00 n_plaq=1503 xi_H=0.1307 (380 s)
+  T_04_r0.5 tau=6.25 n_plaq=1305 xi_H=0.1462 (593 s)
+  T_04_r0.5 tau=6.50 n_plaq=1173 xi_H=0.1707 (801 s)
+2026-12-09 00:50:31 parche T_05_r0.5
+  T_05_r0.5 tau=6.00 n_plaq=413 xi_H=0.0359 (369 s)
+  T_05_r0.5 tau=6.25 n_plaq=372 xi_H=0.0417 (576 s)
+  T_05_r0.5 tau=6.50 n_plaq=325 xi_H=0.0473 (781 s)
+2026-12-09 01:03:33 parche T_06_r0.5
+  T_06_r0.5 tau=6.00 n_plaq=220 xi_H=0.0191 (363 s)
+  T_06_r0.5 tau=6.25 n_plaq=192 xi_H=0.0215 (570 s)
+  T_06_r0.5 tau=6.50 n_plaq=164 xi_H=0.0239 (775 s)
+2026-12-09 01:16:27 parche T_07_r0.5
+  T_07_r0.5 tau=6.00 n_plaq=693 xi_H=0.0602 (367 s)
+  T_07_r0.5 tau=6.25 n_plaq=628 xi_H=0.0704 (574 s)
+  T_07_r0.5 tau=6.50 n_plaq=576 xi_H=0.0838 (777 s)
+2026-12-09 01:29:25 parche T_08_r0.5
+  T_08_r0.5 tau=6.00 n_plaq=338 xi_H=0.0294 (366 s)
+  T_08_r0.5 tau=6.25 n_plaq=301 xi_H=0.0337 (575 s)
+  T_08_r0.5 tau=6.50 n_plaq=279 xi_H=0.0406 (779 s)
+2026-12-09 01:42:24 parche T_09_r0.5
+  T_09_r0.5 tau=6.00 n_plaq=759 xi_H=0.0660 (362 s)
+  T_09_r0.5 tau=6.25 n_plaq=646 xi_H=0.0724 (571 s)
+  T_09_r0.5 tau=6.50 n_plaq=429 xi_H=0.0624 (774 s)
+2026-12-09 01:55:18 parche T_10_r0.5
+  T_10_r0.5 tau=6.00 n_plaq=148 xi_H=0.0129 (376 s)
+  T_10_r0.5 tau=6.25 n_plaq=89 xi_H=0.0100 (591 s)
+  T_10_r0.5 tau=6.50 n_plaq=21 xi_H=0.0031 (799 s)
+2026-12-09 02:08:37 parche T_11_r0.5
+  T_11_r0.5 tau=6.00 n_plaq=589 xi_H=0.0512 (371 s)
+  T_11_r0.5 tau=6.25 n_plaq=532 xi_H=0.0596 (577 s)
+  T_11_r0.5 tau=6.50 n_plaq=483 xi_H=0.0703 (785 s)
+2026-12-09 02:21:42 parche T_12_r0.5
+  T_12_r0.5 tau=6.00 n_plaq=615 xi_H=0.0535 (365 s)
+  T_12_r0.5 tau=6.25 n_plaq=558 xi_H=0.0625 (572 s)
+  T_12_r0.5 tau=6.50 n_plaq=507 xi_H=0.0738 (776 s)
+2026-12-09 02:34:38 parche T_13_r0.5
+  T_13_r0.5 tau=6.00 n_plaq=843 xi_H=0.0733 (365 s)
+  T_13_r0.5 tau=6.25 n_plaq=729 xi_H=0.0817 (575 s)
+  T_13_r0.5 tau=6.50 n_plaq=640 xi_H=0.0931 (782 s)
+2026-12-09 02:47:40 parche T_14_r0.5
+  T_14_r0.5 tau=6.00 n_plaq=401 xi_H=0.0349 (360 s)
+  T_14_r0.5 tau=6.25 n_plaq=292 xi_H=0.0327 (566 s)
+  T_14_r0.5 tau=6.50 n_plaq=209 xi_H=0.0304 (767 s)
+2026-12-09 03:00:28 parche T_15_r0.5
+  T_15_r0.5 tau=6.00 n_plaq=153 xi_H=0.0133 (357 s)
+  T_15_r0.5 tau=6.25 n_plaq=123 xi_H=0.0138 (566 s)
+  T_15_r0.5 tau=6.50 n_plaq=72 xi_H=0.0105 (768 s)
+2026-12-09 03:13:16 parche T_16_r0.5
+  T_16_r0.5 tau=6.00 n_plaq=178 xi_H=0.0155 (359 s)
+  T_16_r0.5 tau=6.25 n_plaq=159 xi_H=0.0178 (564 s)
+  T_16_r0.5 tau=6.50 n_plaq=138 xi_H=0.0201 (768 s)
+2026-12-09 03:26:04 parche T_17_r0.5
+  T_17_r0.5 tau=6.00 n_plaq=265 xi_H=0.0230 (358 s)
+  T_17_r0.5 tau=6.25 n_plaq=214 xi_H=0.0240 (563 s)
+  T_17_r0.5 tau=6.50 n_plaq=163 xi_H=0.0237 (765 s)
+2026-12-09 03:38:49 parche T_18_r0.5
+  T_18_r0.5 tau=6.00 n_plaq=538 xi_H=0.0468 (361 s)
+  T_18_r0.5 tau=6.25 n_plaq=459 xi_H=0.0514 (568 s)
+  T_18_r0.5 tau=6.50 n_plaq=360 xi_H=0.0524 (770 s)
+2026-12-09 03:51:40 parche T_19_r0.5
+  T_19_r0.5 tau=6.00 n_plaq=508 xi_H=0.0442 (365 s)
+  T_19_r0.5 tau=6.25 n_plaq=281 xi_H=0.0315 (572 s)
+  T_19_r0.5 tau=6.50 n_plaq=211 xi_H=0.0307 (778 s)
+2026-12-09 04:04:38 parche T_20_r0.5
+  T_20_r0.5 tau=6.00 n_plaq=248 xi_H=0.0216 (363 s)
+  T_20_r0.5 tau=6.25 n_plaq=176 xi_H=0.0197 (570 s)
+  T_20_r0.5 tau=6.50 n_plaq=146 xi_H=0.0212 (774 s)
+2026-12-09 04:17:32 parche T_21_r0.5
+  T_21_r0.5 tau=6.00 n_plaq=583 xi_H=0.0507 (361 s)
+  T_21_r0.5 tau=6.25 n_plaq=485 xi_H=0.0544 (566 s)
+  T_21_r0.5 tau=6.50 n_plaq=436 xi_H=0.0634 (764 s)
+2026-12-09 04:30:16 parche T_22_r0.5
+  T_22_r0.5 tau=6.00 n_plaq=935 xi_H=0.0813 (347 s)
+  T_22_r0.5 tau=6.25 n_plaq=843 xi_H=0.0945 (526 s)
+  T_22_r0.5 tau=6.50 n_plaq=784 xi_H=0.1141 (702 s)
+2026-12-09 04:41:58 parche T_23_r0.5
+  T_23_r0.5 tau=6.00 n_plaq=486 xi_H=0.0423 (308 s)
+  T_23_r0.5 tau=6.25 n_plaq=454 xi_H=0.0509 (483 s)
+  T_23_r0.5 tau=6.50 n_plaq=425 xi_H=0.0618 (657 s)
+2026-12-09 04:52:55 parche T_24_r0.5
+  T_24_r0.5 tau=6.00 n_plaq=0 xi_H=0.0000 (304 s)
+  T_24_r0.5 tau=6.25 n_plaq=0 xi_H=0.0000 (476 s)
+  T_24_r0.5 tau=6.50 n_plaq=0 xi_H=0.0000 (647 s)
+2026-12-09 05:03:42 parche T_25_r0.5
+  T_25_r0.5 tau=6.00 n_plaq=708 xi_H=0.0616 (307 s)
+  T_25_r0.5 tau=6.25 n_plaq=567 xi_H=0.0635 (484 s)
+  T_25_r0.5 tau=6.50 n_plaq=428 xi_H=0.0623 (656 s)
+2026-12-09 05:14:38 parche T_26_r0.5
+  T_26_r0.5 tau=6.00 n_plaq=923 xi_H=0.0802 (310 s)
+  T_26_r0.5 tau=6.25 n_plaq=776 xi_H=0.0870 (485 s)
+  T_26_r0.5 tau=6.50 n_plaq=696 xi_H=0.1013 (658 s)
+2026-12-09 05:25:36 parche T_27_r0.5
+  T_27_r0.5 tau=6.00 n_plaq=666 xi_H=0.0579 (308 s)
+  T_27_r0.5 tau=6.25 n_plaq=595 xi_H=0.0667 (480 s)
+  T_27_r0.5 tau=6.50 n_plaq=538 xi_H=0.0783 (647 s)
+2026-12-09 05:36:23 parche T_28_r0.5
+  T_28_r0.5 tau=6.00 n_plaq=240 xi_H=0.0209 (301 s)
+  T_28_r0.5 tau=6.25 n_plaq=193 xi_H=0.0216 (472 s)
+  T_28_r0.5 tau=6.50 n_plaq=147 xi_H=0.0214 (638 s)
+2026-12-09 05:47:02 parche T_29_r0.5
+  T_29_r0.5 tau=6.00 n_plaq=245 xi_H=0.0213 (302 s)
+  T_29_r0.5 tau=6.25 n_plaq=207 xi_H=0.0232 (473 s)
+  T_29_r0.5 tau=6.50 n_plaq=173 xi_H=0.0252 (642 s)
+2026-12-09 05:57:44 parche T_30_r0.5
+  T_30_r0.5 tau=6.00 n_plaq=132 xi_H=0.0115 (306 s)
+  T_30_r0.5 tau=6.25 n_plaq=108 xi_H=0.0121 (476 s)
+  T_30_r0.5 tau=6.50 n_plaq=81 xi_H=0.0118 (644 s)
+2026-12-09 06:08:28 parche T_31_r0.5
+  T_31_r0.5 tau=6.00 n_plaq=964 xi_H=0.0838 (303 s)
+  T_31_r0.5 tau=6.25 n_plaq=876 xi_H=0.0982 (472 s)
+  T_31_r0.5 tau=6.50 n_plaq=767 xi_H=0.1116 (641 s)
+2026-12-09 06:19:09 parche Z_00_r0.5
+  Z_00_r0.5 tau=6.00 n_plaq=1071 xi_H=0.0931 (468 s)
+  Z_00_r0.5 tau=6.25 n_plaq=963 xi_H=0.1079 (735 s)
+  Z_00_r0.5 tau=6.50 n_plaq=855 xi_H=0.1244 (1001 s)
+2026-12-09 06:35:49 parche Z_01_r0.5
+  Z_01_r0.5 tau=6.00 n_plaq=116 xi_H=0.0101 (467 s)
+  Z_01_r0.5 tau=6.25 n_plaq=89 xi_H=0.0100 (728 s)
+  Z_01_r0.5 tau=6.50 n_plaq=62 xi_H=0.0090 (987 s)
+2026-12-09 06:52:16 parche Z_02_r0.5
+  Z_02_r0.5 tau=6.00 n_plaq=251 xi_H=0.0218 (464 s)
+  Z_02_r0.5 tau=6.25 n_plaq=194 xi_H=0.0217 (724 s)
+  Z_02_r0.5 tau=6.50 n_plaq=136 xi_H=0.0198 (984 s)
+2026-12-09 07:08:40 parche Z_03_r0.5
+  Z_03_r0.5 tau=6.00 n_plaq=737 xi_H=0.0641 (471 s)
+  Z_03_r0.5 tau=6.25 n_plaq=648 xi_H=0.0726 (735 s)
+  Z_03_r0.5 tau=6.50 n_plaq=590 xi_H=0.0859 (1004 s)
+2026-12-09 07:25:25 parche T2_00_r1.0
+  T2_00_r1.0 tau=6.00 n_plaq=352 xi_H=0.0621 (27 s)
+  T2_00_r1.0 tau=6.25 n_plaq=308 xi_H=0.0701 (41 s)
+  T2_00_r1.0 tau=6.50 n_plaq=251 xi_H=0.0742 (55 s)
+2026-12-09 07:26:32 parche T2_01_r1.0
+  T2_01_r1.0 tau=6.00 n_plaq=153 xi_H=0.0270 (26 s)
+  T2_01_r1.0 tau=6.25 n_plaq=140 xi_H=0.0318 (40 s)
+  T2_01_r1.0 tau=6.50 n_plaq=126 xi_H=0.0373 (55 s)
+2026-12-09 07:27:27 parche T2_02_r1.0
+  T2_02_r1.0 tau=6.00 n_plaq=679 xi_H=0.1197 (27 s)
+  T2_02_r1.0 tau=6.25 n_plaq=611 xi_H=0.1390 (41 s)
+  T2_02_r1.0 tau=6.50 n_plaq=468 xi_H=0.1384 (55 s)
+2026-12-09 07:28:22 parche T2_03_r1.0
+  T2_03_r1.0 tau=6.00 n_plaq=385 xi_H=0.0679 (26 s)
+  T2_03_r1.0 tau=6.25 n_plaq=346 xi_H=0.0787 (40 s)
+  T2_03_r1.0 tau=6.50 n_plaq=323 xi_H=0.0955 (54 s)
+2026-12-09 07:29:16 parche T2_04_r1.0
+  T2_04_r1.0 tau=6.00 n_plaq=252 xi_H=0.0444 (25 s)
+  T2_04_r1.0 tau=6.25 n_plaq=194 xi_H=0.0441 (40 s)
+  T2_04_r1.0 tau=6.50 n_plaq=173 xi_H=0.0512 (54 s)
+2026-12-09 07:30:10 parche T2_05_r1.0
+  T2_05_r1.0 tau=6.00 n_plaq=168 xi_H=0.0296 (26 s)
+  T2_05_r1.0 tau=6.25 n_plaq=123 xi_H=0.0280 (40 s)
+  T2_05_r1.0 tau=6.50 n_plaq=92 xi_H=0.0272 (54 s)
+2026-12-09 07:31:04 parche T2_06_r1.0
+  T2_06_r1.0 tau=6.00 n_plaq=349 xi_H=0.0615 (26 s)
+  T2_06_r1.0 tau=6.25 n_plaq=315 xi_H=0.0717 (41 s)
+  T2_06_r1.0 tau=6.50 n_plaq=279 xi_H=0.0825 (55 s)
+2026-12-09 07:31:59 parche T2_07_r1.0
+  T2_07_r1.0 tau=6.00 n_plaq=362 xi_H=0.0638 (26 s)
+  T2_07_r1.0 tau=6.25 n_plaq=271 xi_H=0.0616 (41 s)
+  T2_07_r1.0 tau=6.50 n_plaq=226 xi_H=0.0668 (55 s)
+2026-12-09 07:32:54 parche T2_08_r1.0
+  T2_08_r1.0 tau=6.00 n_plaq=414 xi_H=0.0730 (26 s)
+  T2_08_r1.0 tau=6.25 n_plaq=394 xi_H=0.0896 (40 s)
+  T2_08_r1.0 tau=6.50 n_plaq=374 xi_H=0.1106 (55 s)
+2026-12-09 07:33:49 parche T2_09_r1.0
+  T2_09_r1.0 tau=6.00 n_plaq=393 xi_H=0.0693 (26 s)
+  T2_09_r1.0 tau=6.25 n_plaq=342 xi_H=0.0778 (40 s)
+  T2_09_r1.0 tau=6.50 n_plaq=270 xi_H=0.0798 (54 s)
+2026-12-09 07:34:44 parche T2_10_r1.0
+  T2_10_r1.0 tau=6.00 n_plaq=0 xi_H=0.0000 (26 s)
+  T2_10_r1.0 tau=6.25 n_plaq=0 xi_H=0.0000 (40 s)
+  T2_10_r1.0 tau=6.50 n_plaq=0 xi_H=0.0000 (54 s)
+2026-12-09 07:35:38 parche T2_11_r1.0
+  T2_11_r1.0 tau=6.00 n_plaq=192 xi_H=0.0339 (25 s)
+  T2_11_r1.0 tau=6.25 n_plaq=152 xi_H=0.0346 (40 s)
+  T2_11_r1.0 tau=6.50 n_plaq=100 xi_H=0.0296 (54 s)
+2026-12-09 07:36:32 parche T2_12_r1.0
+  T2_12_r1.0 tau=6.00 n_plaq=316 xi_H=0.0557 (26 s)
+  T2_12_r1.0 tau=6.25 n_plaq=280 xi_H=0.0637 (40 s)
+  T2_12_r1.0 tau=6.50 n_plaq=268 xi_H=0.0792 (54 s)
+2026-12-09 07:37:26 parche T2_13_r1.0
+  T2_13_r1.0 tau=6.00 n_plaq=287 xi_H=0.0506 (26 s)
+  T2_13_r1.0 tau=6.25 n_plaq=245 xi_H=0.0557 (40 s)
+  T2_13_r1.0 tau=6.50 n_plaq=205 xi_H=0.0606 (55 s)
+2026-12-09 07:38:21 parche T2_14_r1.0
+  T2_14_r1.0 tau=6.00 n_plaq=220 xi_H=0.0388 (26 s)
+  T2_14_r1.0 tau=6.25 n_plaq=172 xi_H=0.0391 (40 s)
+  T2_14_r1.0 tau=6.50 n_plaq=145 xi_H=0.0429 (54 s)
+2026-12-09 07:39:15 parche T2_15_r1.0
+  T2_15_r1.0 tau=6.00 n_plaq=369 xi_H=0.0651 (26 s)
+  T2_15_r1.0 tau=6.25 n_plaq=321 xi_H=0.0730 (40 s)
+  T2_15_r1.0 tau=6.50 n_plaq=271 xi_H=0.0801 (55 s)
+2026-12-09 07:40:10 parche T2_00_r0.5
+  T2_00_r0.5 tau=6.00 n_plaq=716 xi_H=0.0622 (300 s)
+  T2_00_r0.5 tau=6.25 n_plaq=623 xi_H=0.0698 (469 s)
+  T2_00_r0.5 tau=6.50 n_plaq=516 xi_H=0.0751 (636 s)
+2026-12-09 07:50:46 parche T2_01_r0.5
+  T2_01_r0.5 tau=6.00 n_plaq=306 xi_H=0.0266 (301 s)
+  T2_01_r0.5 tau=6.25 n_plaq=280 xi_H=0.0314 (470 s)
+  T2_01_r0.5 tau=6.50 n_plaq=255 xi_H=0.0371 (638 s)
+2026-12-09 08:01:24 parche T2_02_r0.5
+  T2_02_r0.5 tau=6.00 n_plaq=1372 xi_H=0.1193 (303 s)
+  T2_02_r0.5 tau=6.25 n_plaq=1237 xi_H=0.1386 (474 s)
+  T2_02_r0.5 tau=6.50 n_plaq=945 xi_H=0.1375 (642 s)
+2026-12-09 08:12:06 parche T2_03_r0.5
+  T2_03_r0.5 tau=6.00 n_plaq=768 xi_H=0.0668 (304 s)
+  T2_03_r0.5 tau=6.25 n_plaq=694 xi_H=0.0778 (474 s)
+  T2_03_r0.5 tau=6.50 n_plaq=645 xi_H=0.0939 (643 s)
+2026-12-09 08:22:49 parche T2_04_r0.5
+  T2_04_r0.5 tau=6.00 n_plaq=516 xi_H=0.0449 (303 s)
+  T2_04_r0.5 tau=6.25 n_plaq=389 xi_H=0.0436 (473 s)
+  T2_04_r0.5 tau=6.50 n_plaq=350 xi_H=0.0509 (641 s)
+2026-12-09 08:33:30 parche T2_05_r0.5
+  T2_05_r0.5 tau=6.00 n_plaq=343 xi_H=0.0298 (303 s)
+  T2_05_r0.5 tau=6.25 n_plaq=257 xi_H=0.0288 (475 s)
+  T2_05_r0.5 tau=6.50 n_plaq=194 xi_H=0.0282 (642 s)
+2026-12-09 08:44:12 parche T2_06_r0.5
+  T2_06_r0.5 tau=6.00 n_plaq=701 xi_H=0.0609 (301 s)
+  T2_06_r0.5 tau=6.25 n_plaq=632 xi_H=0.0708 (471 s)
+  T2_06_r0.5 tau=6.50 n_plaq=562 xi_H=0.0818 (640 s)
+2026-12-09 08:54:52 parche T2_07_r0.5
+  T2_07_r0.5 tau=6.00 n_plaq=726 xi_H=0.0631 (309 s)
+  T2_07_r0.5 tau=6.25 n_plaq=542 xi_H=0.0607 (480 s)
+  T2_07_r0.5 tau=6.50 n_plaq=448 xi_H=0.0652 (650 s)
+2026-12-09 09:05:42 parche T2_08_r0.5
+  T2_08_r0.5 tau=6.00 n_plaq=837 xi_H=0.0728 (302 s)
+  T2_08_r0.5 tau=6.25 n_plaq=790 xi_H=0.0885 (473 s)
+  T2_08_r0.5 tau=6.50 n_plaq=752 xi_H=0.1094 (642 s)
+2026-12-09 09:16:24 parche T2_09_r0.5
+  T2_09_r0.5 tau=6.00 n_plaq=792 xi_H=0.0689 (309 s)
+  T2_09_r0.5 tau=6.25 n_plaq=685 xi_H=0.0768 (485 s)
+  T2_09_r0.5 tau=6.50 n_plaq=545 xi_H=0.0793 (658 s)
+2026-12-09 09:27:22 parche T2_10_r0.5
+  T2_10_r0.5 tau=6.00 n_plaq=0 xi_H=0.0000 (306 s)
+  T2_10_r0.5 tau=6.25 n_plaq=0 xi_H=0.0000 (480 s)
+  T2_10_r0.5 tau=6.50 n_plaq=0 xi_H=0.0000 (651 s)
+2026-12-09 09:38:14 parche T2_11_r0.5
+  T2_11_r0.5 tau=6.00 n_plaq=387 xi_H=0.0336 (311 s)
+  T2_11_r0.5 tau=6.25 n_plaq=303 xi_H=0.0340 (488 s)
+  T2_11_r0.5 tau=6.50 n_plaq=200 xi_H=0.0291 (663 s)
+2026-12-09 09:49:17 parche T2_12_r0.5
+  T2_12_r0.5 tau=6.00 n_plaq=642 xi_H=0.0558 (310 s)
+  T2_12_r0.5 tau=6.25 n_plaq=564 xi_H=0.0632 (487 s)
+  T2_12_r0.5 tau=6.50 n_plaq=539 xi_H=0.0784 (660 s)
+2026-12-09 10:00:17 parche T2_13_r0.5
+  T2_13_r0.5 tau=6.00 n_plaq=574 xi_H=0.0499 (309 s)
+  T2_13_r0.5 tau=6.25 n_plaq=492 xi_H=0.0551 (484 s)
+  T2_13_r0.5 tau=6.50 n_plaq=411 xi_H=0.0598 (658 s)
+2026-12-09 10:11:15 parche T2_14_r0.5
+  T2_14_r0.5 tau=6.00 n_plaq=444 xi_H=0.0386 (305 s)
+  T2_14_r0.5 tau=6.25 n_plaq=351 xi_H=0.0393 (475 s)
+  T2_14_r0.5 tau=6.50 n_plaq=289 xi_H=0.0421 (645 s)
+2026-12-09 10:22:00 parche T2_15_r0.5
+  T2_15_r0.5 tau=6.00 n_plaq=733 xi_H=0.0637 (305 s)
+  T2_15_r0.5 tau=6.25 n_plaq=637 xi_H=0.0714 (481 s)
+  T2_15_r0.5 tau=6.50 n_plaq=542 xi_H=0.0789 (656 s)
+NÚCLEOS RESUELTOS · NACIMIENTO DISPERSO

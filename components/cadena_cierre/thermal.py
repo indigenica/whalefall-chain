@@ -63,6 +63,9 @@ def normalize_continuous(rtol):
         Ntrial+=delta*.98
     if abs(delta)>=1e-7: raise RuntimeError('endpoint/pivot matching did not converge')
     H_end=np.sqrt(rho0/3)
+    # 2026-12-08: 'T_rh_GeV' is the temperature where this integration stops (rho_chi/rho_r = 1e-10, ~18 e-folds after the end),
+    # the matching point used with N_final for N_*.  It is NOT the reheating temperature: at rho_chi = rho_r (~16.4 e-folds)
+    # T ~ 1e10 GeV; the entropy-equivalent instantaneous temperature is ~1.5e10 GeV (chain/u71b_entropia.py, reheating_epochs).
     nr=dict(N_star=en['N_actual'],N_SR_label=Ntrial,n_s=pred['n_s'],r=pred['r'],chi_star=xstar,
         chi_end=en['chi_end'],chi_velocity_end_over_sqrtV0=en['chi_velocity_end'],
         V0=V0,m_chi=m,m_chi_GeV=m*MPL,H_end=H_end,H_end_GeV=H_end*MPL,

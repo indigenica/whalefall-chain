@@ -1,7 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this code or these data, please cite the preprint below."
-title: "WHALEFALL: code, frozen inputs, results and preregistrations for the version-4 preprint"
+title: "WHALEFALL: code, frozen inputs, results and preregistrations for the version-5.1 preprint"
 type: software
+version: "1.4.0"
+date-released: "2026-12-20"
 authors:
   - family-names: Bautista
     given-names: Jose

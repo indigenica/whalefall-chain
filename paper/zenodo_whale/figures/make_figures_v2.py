@@ -56,8 +56,8 @@ def fig_collapse():
     ll = np.linspace(3.4, 4.6, 50)
     for lab, f, ls in models:
         a.plot(ll, f(ll), ls, color="k", lw=0.9, label=lab)
-    a.set_xlabel(r"$\ell_1=\ln(m_r/H)$ at the onset of the collapse"); a.set_ylabel(r"soft momentum $X_0$ (string-independent part)")
-    a.legend(frameon=False, loc="upper left"); a.set_title("(a) lattice, $256^3$--$576^3$", fontsize=9)
+    a.set_xlabel(r"$\ell_1=\ln(m_r/H)$ at the onset of the collapse"); a.set_ylabel("soft momentum $X_0$\n(string-independent part)")
+    a.legend(frameon=False, loc="upper left"); a.set_title("(a) lattice, $256^3$–$576^3$", fontsize=9)
     a = ax[1]
     ll = np.geomspace(3.2, 110, 200)
     lo = np.exp(beta[0] + (pl["p"] - pl["sigma_p"]) * np.log(ll / lp)); hi = np.exp(beta[0] + (pl["p"] + pl["sigma_p"]) * np.log(ll / lp))
@@ -65,7 +65,7 @@ def fig_collapse():
     for lab, f, ls in models:
         a.plot(ll, f(ll), ls, color="k", lw=0.9)
     bc, _, _, _ = wls(l1, X0, sX, lambda x: np.ones((len(x), 1)))
-    a.axhline(bc[0], color=C_GREY, lw=0.7, ls="-."); a.text(12, bc[0] * 0.8, "constant (disfavoured)", fontsize=7, color=C_GREY)
+    a.axhline(bc[0], color=C_GREY, lw=0.7, ls="-."); a.text(12, bc[0] * 0.82, "constant (disfavoured)", fontsize=7, color=C_GREY, va="top")
     a.errorbar(l1, X0, sX, fmt="o", ms=3, color=C_RP3, capsize=1.5)
     for k in ("X0_proporcional_a_l1", "X0_lineal_en_l1", "potencia_libre"):
         a.plot([L_UNIV], [d["models"][k]["X_univ"]], "s", ms=4, mfc="white", color="k")
@@ -76,7 +76,7 @@ def fig_collapse():
     a.set_xscale("log"); a.set_yscale("log"); a.set_xlim(3.2, 110); a.set_ylim(4, 2500)
     a.set_xlabel(r"$\ell$"); a.set_ylabel(r"$X_0(\ell)$; squares: $X_{\rm univ}$")
     a.set_title(r"(b) extrapolation to $\ell\simeq90$", fontsize=9)
-    fig.tight_layout(); fig.savefig(OUT / "fig_collapse.pdf"); plt.close(fig)
+    fig.tight_layout(); fig.savefig(OUT / "fig_collapse.pdf", bbox_inches="tight", pad_inches=0.06); plt.close(fig)
 
 
 def fig_band():
@@ -108,13 +108,13 @@ def fig_band():
     a.set_yticks([0.03, 0.06, 0.1, 0.25, 0.5, 1]); a.set_yticklabels(["0.03", "0.06", "0.1", "0.25", "0.5", "1"])
     a.set_xticks([200, 300, 500, 1000]); a.set_xticklabels(["200", "300", "500", "1000"])
     a.set_xlabel(r"soft momentum of the collapse in the universe, $X_{\rm univ}$"); a.set_ylabel(r"$F/F_0$")
-    a.minorticks_off(); a.legend(frameon=True, framealpha=0.9, edgecolor="none", loc="lower left", fontsize=6.5)
-    a.text(pl["X_univ"] * 1.03, 0.9, "central", fontsize=7, color=C_RP3)
-    fig.tight_layout(); fig.savefig(OUT / "fig_band.pdf"); plt.close(fig)
+    a.minorticks_off(); a.legend(frameon=True, framealpha=0.88, edgecolor="none", loc="center right", bbox_to_anchor=(0.985, 0.46), fontsize=6.0, labelspacing=0.28)
+    a.text(pl["X_univ"] * 1.04, 0.92, "central", fontsize=7, color=C_RP3, ha="left")
+    fig.tight_layout(); fig.savefig(OUT / "fig_band.pdf", bbox_inches="tight", pad_inches=0.06); plt.close(fig)
 
 
 def fig_lyafull():
-    fig, a = plt.subplots(figsize=(4.6, 2.8))
+    fig, a = plt.subplots(figsize=(5.1, 2.9))
     sets = [("u15c", "U15C_RESULT.json", {"U15c_B2_F0.5_r1": r"$0.5F_0$, earlier population", "U15c_B2_F0.35_r3": r"$0.35F_0$, earlier population"}, ":"),
             ("u15d", "U15D_RESULT.json", None, "-")]
     cols = {"U15d_F1_Y1.20": "#762a83", "U15d_F1_Y1.70": "#b2182b", "U15d_F0.85_Y1.98": "#ef8a62", "U15d_F0.7_Y1.98": "#1b7837"}
@@ -128,11 +128,11 @@ def fig_lyafull():
             else:
                 t = r["tables"][k]
                 a.plot(s, y, ls, color=cols[k], lw=1.2, label=(rf"${t['F_over_F0']:g}F_0$" if t["F_over_F0"] != 1 else "$F_0$") + rf", $X\approx{t['X_univ']:.0f}$")
-    a.axhline(math.exp(-2), color="k", lw=0.7, ls="--"); a.text(0.9, math.exp(-2) * 1.1, r"$e^{-2}$", fontsize=7)
+    a.axhline(math.exp(-2), color="k", lw=0.7, ls="--"); a.text(0.03, math.exp(-2) * 1.12, r"$e^{-2}$", fontsize=7, va="bottom")
     a.axvline(1, color=C_GREY, lw=0.6)
     a.set_xlabel(r"amplitude $s$ of the non-cold component ($s=1$: the model, $s=0$: CDM)"); a.set_ylabel(r"$p(s)/p_{\max}$")
-    a.set_xlim(0, 1.05); a.set_ylim(0, 1.1); a.legend(frameon=False, fontsize=6.5, loc="lower left", bbox_to_anchor=(0.0, 0.2))
-    fig.tight_layout(); fig.savefig(OUT / "fig_lyafull.pdf"); plt.close(fig)
+    a.set_xlim(0, 1.05); a.set_ylim(0, 1.1); a.legend(frameon=False, fontsize=5.8, handlelength=1.8, labelspacing=0.35, loc="lower left", bbox_to_anchor=(0.005, 0.20))
+    fig.tight_layout(); fig.savefig(OUT / "fig_lyafull.pdf", bbox_inches="tight", pad_inches=0.06); plt.close(fig)
 
 
 if __name__ == "__main__":

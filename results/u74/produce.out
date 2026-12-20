@@ -1,0 +1,12 @@
+U74_ROW R0 {'seconds': 0.4, 'reached': True, 'a_switch': 10.726768806861196, 'N_Q': 2.3727423749323213, 'var_at_end_of_inflation': np.float64(1.7862448837690488e-06)}
+U74_ROW R0p {'seconds': 0.3, 'reached': True, 'a_switch': 11.140924316118635, 'N_Q': 2.410625203778693, 'var_at_end_of_inflation': np.float64(1.7855849669175798e-06)}
+U74_ROW V1 {'seconds': 57.2, 'reached': True, 'a_switch': 8.244295627253683, 'N_Q': 2.109521522071548, 'var_at_end_of_inflation': np.float64(0.0045118122140027535)}
+U74_ROW V1s {'seconds': 100.1, 'reached': True, 'a_switch': 7.942274493390079, 'N_Q': 2.072199694361872, 'var_at_end_of_inflation': np.float64(0.00451315721521363)}
+U74_ROW V2 {'seconds': 159.7, 'reached': True, 'a_switch': 8.24537715792448, 'N_Q': 2.10965269880094, 'var_at_end_of_inflation': np.float64(0.004513551601022725)}
+U74_ROW V3a {'seconds': 59.6, 'reached': True, 'a_switch': 8.24689444833215, 'N_Q': 2.109836698973648, 'var_at_end_of_inflation': np.float64(0.0010956258812996758)}
+U74_ROW V3b {'seconds': 56.4, 'reached': True, 'a_switch': 8.23440611485042, 'N_Q': 2.108321243828113, 'var_at_end_of_inflation': np.float64(0.018181503300680604)}
+U74_ROW V3c {'seconds': 56.3, 'reached': True, 'a_switch': 8.246591775846959, 'N_Q': 2.1097999969106502, 'var_at_end_of_inflation': np.float64(1.243779503030495e-05)}
+U74_ROW V6 {'seconds': 0.1, 'reached': True, 'a_switch': 7.860085863813942, 'N_Q': 2.0617975305308036, 'var_at_end_of_inflation': np.float64(0.0044639624172939495)}
+U74_ROW N1 {'seconds': 151.9, 'reached': True, 'a_switch': 8.244295183114565, 'N_Q': 2.1095214681992527, 'var_at_end_of_inflation': np.float64(0.004511811508952237)}
+U74_L [(3203, 61.83980983489693, 2.261415366461072, 6.488215488215489), (3204, 61.83980983489693, 2.261415366461072, 6.363636363636365)]
+U74 SUSTITUYE dN -0.3005426805704494 s 0.001200278243435271 {'G0': True, 'G1': True, 'G2': True, 'G3': True}

@@ -39,6 +39,7 @@ def main():
     u15 = _j("lya", "results", "u15", "U15_RESULT.json"); u15b = _j("lya", "results", "u15b", "U15B_RESULT.json"); u15c = _j("lya", "results", "u15c", "U15C_RESULT.json")
     u15c_final = bool(u15c and str(u15c.get("verdict_U15c", "")).startswith("RAMA_VIVA"))      # PENDIENTE / INCONCLUSO: no ratios
     u15c_allowed = bool(u15c_final and u15c["verdict_U15c"] == "RAMA_VIVA_PERMITIDA_LYA_COMPLETO" and all("p1_over_pmax" in v for v in u15c["cases"].values())); u12 = _j("lya", "results", "u12", "U12_RESULT.json")
+    u74 = _j("results", "u74", "U74_RESULT.json")
     aud = _j("audit", "u4_u11", "a1_network.json"); u17 = (lambda f: json.loads(f.read_text()) if f.exists() else None)(RESULTS / "u17_ksw.json"); u16 = _j("network", "results", "u16", "U16_RESULT.json")
     u17b = _j("lya", "results", "u17b", "U17B_RESULT.json"); u18 = _j("network", "results", "u18", "U18_RESULT.json"); u19 = _j("network", "results", "u19", "U19_RESULT.json")
     u17c = _j("lya", "results", "u17c", "U17C_RESULT.json"); u17d = _j("lya", "results", "u17d", "U17D_RESULT.json")
@@ -89,15 +90,24 @@ def main():
         dict(link="3 bomba χ + disparo por la garganta → aterrizaje χ_land", status="PASS_NUMERICS (homogéneo)",
              evidence="C45g/C45h (R_throat ≈ 1); cadena_cierre 'garganta fuerte' = " + cc["garganta fuerte -> coherencia del disparo"]["state"],
              open="lanzamiento global inhomogéneo"),
-        dict(link="4 fase eterna (P_ζ > 1) en la misma meseta", status="PASS_EFFECTIVE_TOY · D3 FRÁGIL · UV (b)",
-             evidence=f"U1-S2{' (polo)' if PLATEAU == 'pole' else ''}: χ_et = {s2['eternal']['chi_Pzeta_1']:.1f} con el V0 común; cota de planitud {s2['eternal']['flatness_bound_per_MPl']:.2e}/M_Pl; C45i FRÁGIL{' (calculado con la suma)' if PLATEAU == 'pole' else ''}; docs/literatura/NOTA_D3_UV.md",
-             open="protección UV de la meseta (incompatible con las conjeturas de la ciénaga); medida (D9); islas (D12)"),
+        dict(link="4 rama del bolsillo: directa (por defecto) o fase eterna (P_ζ > 1, opcional) en la misma meseta",
+             status="DIRECTA: D3 ≈ 7–8 M_Pl, como la meseta estándar · ETERNA (opcional): PASS_EFFECTIVE_TOY · D3 FRÁGIL · UV (b)",
+             evidence=("rama directa: la meseta debe ser plana hasta el aterrizaje, χ_max − χ_fin ≈ 7.1 M_Pl en el hijo directo viable más bajo del padre "
+                       "de radiación y 8.4 M_Pl en el universo de la receta (docs/informes/NOTA_MESETA_CIENAGA.md, docs/RECETA_UNIVERSO.md, "
+                       "docs/informes/NOTA_FASE_ETERNA_OPCIONAL.md); "
+                       f"rama eterna, U1-S2{' (polo)' if PLATEAU == 'pole' else ''}: χ_et = {s2['eternal']['chi_Pzeta_1']:.1f} con el V0 común; cota de planitud {s2['eternal']['flatness_bound_per_MPl']:.2e}/M_Pl; C45i FRÁGIL{' (calculado con la suma)' if PLATEAU == 'pole' else ''}; docs/literatura/NOTA_D3_UV.md"),
+             open="directa: rango super-Planckiano en tensión con la conjetura de distancia; eterna: protección UV de la meseta (incompatible con las "
+                  "conjeturas de la ciénaga); qué rama nos alberga es la medida (D9); islas (D12) solo con la rama eterna"),
         dict(link="5 bolsillo: inflación observable, fin, recalentamiento σ, pivote", status="PASS_NUMERICS",
              evidence=f"U1-S2 rehace el pivote (máx. rel. {s2['pivot_max_rel']:.1e}): n_s = {s2['observables']['n_s']:.4f}, r = {s2['observables']['r']:.4f}"
                       + (f"; meseta de polo (U26): Δn_s = {s2['pole_vs_sum']['dn_s']:+.1e} y Δr/r = {s2['pole_vs_sum']['dr_rel']:+.1%} frente a la suma" if PLATEAU == "pole" else ""),
              open="precalentamiento no lineal; espectros a primer orden"),
         dict(link="6 χ → curvatura → ordenación Q en RP³", status=cc["χ -> curvatura -> ordenación Q"]["state"],
-             evidence="data/cadena_cierre/contract.json (q_bridge); action/ (acción común, residuos simbólicos nulos)", open="Q espectador; normalización heredada"),
+             evidence="data/cadena_cierre/contract.json (q_bridge); action/ (acción común, residuos simbólicos nulos)"
+                      + (f"; U74: vacío canónico de Q desde la inflación, {u74['verdict']}: N_Q = {u74['rows']['V1']['N_Q']:.2f} e-folds (polo), "
+                         f"frente a {u74['rows']['R0']['N_Q']:.2f} con ε = 10⁻³ heredado" if u74 else ""),
+             open="Q espectador; " + ("normalización cinética de Q tomada de la F de la cadena (F = √(2Z_Q)·E), no derivada de la acción común (U74)"
+                                       if u74 and u74["verdict"].startswith("SUSTITUYE") else "normalización heredada")),
         dict(link="7 red de cuerdas ℤ₂ (cicatrices)", status="LOCAL_3D_RESOLVED · RED_REPRESENTATIVA_ABIERTA",
              evidence=f"docs/evidencia/cierre_*; data/cierre_cosmologia/closure_status.json: {s3['network']['local_certified_perimeters']} perímetros certificados en el octree 3D",
              open="red representativa con núcleos resueltos y AMR bidireccional"),
@@ -178,9 +188,18 @@ def main():
         dict(link="11 observables: n_s, r, ΔN_eff, ondas, minicúmulos", status="PREDICCIONES CONDICIONALES",
              evidence="docs/informes/INFORME_U1_CIERRE.md §3; docs/PREDICCIONES.md" + ("; docs/informes/INFORME_U14.md" if u14 else ""),
              open="SNR de LISA; verosimilitud CMB" + (f"; minicúmulos (U14): {u14['verdict_U14']}, f_MC ≲ {u14['min_f_MC_max']['estricta (EROS-2, 0.08)']:.2f} con EROS-2 estricta" if u14 else "")),
-        dict(link="12 islas → agujeros negros → descendencia (cierre del ciclo)", status=cc["región eterna -> islas/agujeros negros -> descendencia"]["state"],
+        dict(link="12 islas → agujeros negros → descendencia (cierre del ciclo; solo si hay rama eterna)", status=cc["región eterna -> islas/agujeros negros -> descendencia"]["state"],
              evidence="D12 (argumento, docs/evidencia/nacimiento_c45/INFORME_C45IJ.md §4); data/cadena_cierre/contract.json", open="unión, radio crítico, función de masas"),
     ]
+    # 13 Dec 2026: the band in force leads the decisive link; the history below is kept as it was written (0.09-0.7 F0 was the
+    # preregistered band of 18 Oct, before U19d/U17g moved the central extrapolation to X ~ 556)
+    _band_now = ""
+    if u17g and u17g.get("bands") and u17g.get("pipeline_ok") and u19d and u19d.get("models"):
+        _bc = min(u17g["bands"].items(), key=lambda kv: abs(162 * float(kv[0][1:]) - u19d["models"]["potencia_libre"]["X_univ"]))[1]
+        _lo = [b["F_min_contiguous_over_F0"] for b in u17g["bands"].values()]; _hi = [b["F_max_over_F0"] for b in u17g["bands"].values()]
+        _band_now = (f"Vigente (U19d + U17g + U15d + U23): en la extrapolación central del colapso (X ≈ {u19d['models']['potencia_libre']['X_univ']:.0f}) "
+                     f"F ≈ {_bc['F_min_contiguous_over_F0']:.2f}–{_bc['F_max_over_F0']:g} F₀; sobre todo el intervalo de X, borde superior "
+                     f"{min(_hi):g}–0.85 F₀ y borde inferior {min(_lo):g}–0.09 F₀ (superradiancia estelar). Historia: ")
     out = dict(kind="unified_closure_contract", plateau=PLATEAU, cosmology_closed=False, conditional_closure=s5["verdict"],
                stage_status=dict(S1=s1["status"], S2=s2["pivot_status"], S3=s3["status"], S4=s4["status"], S5=s5["verdict"], S6=(s6["verdict"] if s6 else None), U3a=(u3a["verdict_preregistered"] if u3a else None),
                                  U4a=(u4a["verdict_preregistered"] if u4a else None), U4b=("GATES_PASSED, R_Γ en el atractor" if u4b_rp3 else None),
@@ -273,7 +292,7 @@ def main():
                                  U40=(u40["verdict"] if u40 else None), U41=(u41["verdict"] if u41 else None),
                                  U42=((u42["verdict"] + " (informativo: desincronía externa)") if u42 else None),
                                  U9=(u9["classification"] + " (dentro de la ventana ℓ ≤ 5.66)" if u9 else None)),
-               decisive_open_link=("10e: banda combinada preregistrada (U17e + U20b + U23 + U17f): rama viva con F ≈ 0.09–0.7 F₀ en todo el intervalo del colapso "
+               decisive_open_link=(_band_now + "10e: banda combinada preregistrada (U17e + U20b + U23 + U17f): rama viva con F ≈ 0.09–0.7 F₀ en todo el intervalo del colapso "
                                    "(X del universo ≈ 170–320); hasta 0.85 F₀ con X ≲ 275 y hasta F₀ con X ≲ 194, este solo por forma; la extrapolación ∝ ℓ (X ≈ 195) cae en la frontera. "
                                    "Con la cota secundaria de supermasivos, 0.09–0.5 F₀ (0.7 F₀ con X ≲ 220). Materia oscura fría dominada por el colapso; LISA solo si F₀ y sin la cota de supermasivos. "
                                    + (("La verosimilitud completa de Lyα (U15c) permite los bordes 0.35–0.5 F₀, indistinguibles de CDM; "
@@ -326,6 +345,24 @@ def main():
                                    "8 red → fuente (ε): medido en cociente, falta el atractor de escalado"), measured_closure=(s6["verdict"] if s6 else None),
                note_historical_labels=("S6 = FALSADA_EN_FORMA_ACTUAL es la puerta proxy antigua (antes de CLASS); el estado actual de la inferencia, "
                                        "con su grado de certeza, está en docs/ESTADO_ACTUAL.md"), requirement_on_source=s5["requirement_on_source"], predictions_K_sw_0_1=s5["predictions_K_sw_0_1"], links=L)
+    # U75 (ESPEC_U75 §5, enmienda 1): the dark sector in two layers.  The RP3 branch above is unchanged; the W-grav layer is added
+    s4w = S("s4w_gravitatoria.json") if (RESULTS / "s4w_gravitatoria.json").exists() else None
+    if s4w:
+        out["stage_status"]["S4w"] = s4w["status"]
+        out["stage_status"]["U75"] = (f"{s4w['verdict_U75b']} (enmienda 1): m* = {s4w['m_star_GeV']:.3g} GeV con esta meseta; "
+                                      "CRUCE_CONFIRMADO con el polo (3.32 m_χ), XI_MODERADO (ξ ∈ [1/6 − 0.05, 1/6 + 0.02]), "
+                                      "MESETA_SENSIBLE (la suma da 1.94×10¹⁴ GeV, −35 %)")
+        u76 = _j("results", "u76_xi0.json")      # U76 (ESPEC_U76): xi = 0 and 1/12 with the U75b integrator, pole; behind the window of 13w
+        if u76:
+            out["stage_status"]["U76"] = (f"{u76['verdict_U76']}: m* = " + ", ".join(f"{v:.2f} m_χ (ξ = {k.split(' ')[0]})" for k, v in u76["m_star_by_xi"].items())
+                                          + "; la ventana de ξ de la capa pasa a [0, 1/6 + 0.02] (pieza 13w, decisión del autor del 9 dic)")
+        out["dark_layers"] = dict(
+            W_grav=dict(role="cierre mínimo", status=s4w["status"], m_star_GeV=s4w["m_star_GeV"], m_star_over_mchi=s4w["m_star_over_mchi"],
+                        conditions=s4w["conditions"], predictions="ninguna propia: materia oscura fría que solo se ve por la gravedad",
+                        evidence="docs/informes/INFORME_U75.md (enmienda 1); results/u75b_proyeccion.json; chain/s4w_gravitatoria.py"
+                                 + ("; docs/informes/INFORME_U76.md (ξ = 0 y 1/12); results/u76_xi0.json" if u76 else "")),
+            RP3=dict(role="extensión predictiva", status=out["conditional_closure"], conditions=["calidad de m_G (U70, NOTA_UV_MG_MODELO.md §7)", "extrapolación de la red"],
+                     predictions="banda de m_G, triplete O(3), supresión de Lyα en el borde de F", evidence="decisive_open_link"))
     if PLATEAU != "pole": out["stage_status"].pop("U26", None)       # U26 is the pole's verdict; the sum contract stays as before U26
     save("CONTRATO_CIERRE.json", out)
     print("contract written:", out["stage_status"])

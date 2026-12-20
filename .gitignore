@@ -43,3 +43,5 @@ results/explora_reticulo/buffer/
 results/u31/campos/
 results/u31/ckpt/
 results/u31/buffer/
+# U73: campos de la caja gruesa (≈ 2 GB, se regeneran con u73.py grueso)
+results/u73/grueso/
